@@ -5,30 +5,30 @@
   "uf_nome": "Amazonas",
   "descricao": "Veja como funcionam as licitações de material de construção, elétrico e hidráulico no Amazonas e como saber quais combinam com a sua empresa.",
   "abertura": "Se você vende cimento, fio, cano, tinta ou ferramenta no Amazonas, o poder público também compra o que você vende. Prefeituras, governo do estado, escolas e hospitais precisam de material para reformar e manter prédios, de Manaus a Parintins.\n\nEssas compras aparecem como licitações no PNCP, o portal oficial onde os órgãos publicam suas contratações. Esta página reúne as licitações de material de construção, elétrico e hidráulico do Amazonas que estão na nossa base, com órgão, objeto e prazo.\n\nComo usar a lista\n\nVeja o que cada órgão pede e compare com o que você já fornece. Anote o prazo para enviar proposta. Confira no edital os documentos exigidos. Muita empresa pequena perde por detalhe de papel, não por preço.\n\nQuer saber quais dessas licitações combinam com a sua empresa? Faça o raio-x grátis no WhatsApp: Quero meu raio-x. Mensalidade pequena e o resto só quando você ganha.",
-  "atualizado": "2026-11-29",
+  "atualizado": "2026-11-30",
   "periodo": {
     "inicio": "2026-01-02",
-    "fim": "2026-10-30"
+    "fim": "2026-10-31"
   },
   "fonte": {
     "nome": "PNCP (Portal Nacional de Contratações Públicas)",
     "url": "https://pncp.gov.br"
   },
-  "total_itens": 2711,
+  "total_itens": 5313,
   "numeros": [
     {
       "rotulo": "itens publicados por órgãos públicos",
-      "valor": 2711,
+      "valor": 5313,
       "formato": "inteiro"
     },
     {
       "rotulo": "órgãos compradores diferentes",
-      "valor": 46,
+      "valor": 120,
       "formato": "inteiro"
     },
     {
-      "rotulo": "valor estimado dos 1816 itens homologados",
-      "valor": 66114300,
+      "rotulo": "valor estimado dos 4418 itens homologados",
+      "valor": 297186108,
       "formato": "reais"
     },
     {
@@ -37,38 +37,7 @@
       "formato": "inteiro"
     }
   ],
-  "compras_abertas": [
-    {
-      "orgao": "Municipio de Silves",
-      "objeto": "[LICITANET] - FORMAÇÃO DE REGISTRO DE PREÇOS PARA A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA FABRICAÇÃO E FORNECIMENTO DE EMBARCAÇÕES REGIONAIS FLUVIAIS DE MADEIRA, COM COMPRIMENTOS DE 15 E 19 METROS...",
-      "prazo": "2026-11-30",
-      "url": "https://pncp.gov.br/app/editais/04477634000190/2026/58"
-    },
-    {
-      "orgao": "Tribunal de Contas do Estado do Amazonas",
-      "objeto": "Formação de Ata de Registro de Preços para futura e eventual contratação de empresa especializada no fornecimento de até 04 (quatro) equipamentos de Firewall de Próxima Geração Palo Alto Networks...",
-      "prazo": "2026-11-30",
-      "url": "https://pncp.gov.br/app/editais/05829742000148/2026/50"
-    },
-    {
-      "orgao": "Municipio de Alvaraes",
-      "objeto": "CONTRATAÇÃO DE PESSOA JURÍDICA PARA AQUISIÇÃO DE MÁQUINAS E EQUIPAMENTOS AGRÍCOLAS, DESTINADOS AO FORTALECIMENTO DAS ATIVIDADES PRODUTIVAS DAS ASSOCIAÇÕES E DOS AGRICULTORES FAMILIARES DO MUNICÍPIO...",
-      "prazo": "2026-12-02",
-      "url": "https://pncp.gov.br/app/editais/04628335000100/2026/23"
-    },
-    {
-      "orgao": "Instituto de Previdencia do Municipio de Coari/am",
-      "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada em prestação de serviço de fornecimento de solução de gestão, incluindo os serviços de licenciamento de uso de sistemas integrados...",
-      "prazo": "2026-12-02",
-      "url": "https://pncp.gov.br/app/editais/84455401000126/2026/4"
-    },
-    {
-      "orgao": "Municipio de Itacoatiara",
-      "objeto": "[LICITANET] - Aquisição de Produtos para a Saúde Destinados Ao Abastecimento Da Secretaria Municipal De Saúde De Itacoatiara/AM E de Todas As Unidades que compõem A Rede Municipal De Saúde.",
-      "prazo": "2026-12-03",
-      "url": "https://pncp.gov.br/app/editais/04241980000175/2026/78"
-    }
-  ],
+  "compras_abertas": [],
   "perguntas": [
     {
       "pergunta": "Onde encontro licitações de material de construção no Amazonas?",
