@@ -46,6 +46,26 @@ const PASSOS = [
   },
 ];
 
+const ATUALIZAR =
+  "Atualize o plugin fortivus: baixe https://tribesolutions.com.br/curso/fortivus/fortivus-claude.zip, extraia por cima da pasta fortivus-claude no meu usuário (no Windows: Expand-Archive -Force para $env:USERPROFILE) e rode claude plugin marketplace update fortivus. Me mostre a versão do plugin no final.";
+
+const MEMORIA = [
+  {
+    arquivo: "CLAUDE.md",
+    oque: "As regras fixas do seu Claude: quem você é, seu setor, como ele deve responder e o que nunca pode fazer (enviar sem você revisar, pedir senha, apagar arquivo). Ele lê esse arquivo no começo de toda conversa.",
+    praque: "Você não precisa repetir as mesmas instruções todo dia, e as regras de segurança do escritório valem sempre.",
+    pedido:
+      "Crie meu CLAUDE.md global em ~/.claude/CLAUDE.md. Sou <nome>, do setor <setor> da Fortivus. Minha pasta de trabalho é <pasta>. Regras: responder em português, curto; nunca pedir ou guardar senha ou certificado; nunca enviar e-mail ou mensagem sem eu revisar; nunca apagar arquivo; usar só os dados de cliente necessários (LGPD). Antes de qualquer tarefa, ler ~/.claude/LESSONS.md. Me mostre o texto antes de salvar.",
+  },
+  {
+    arquivo: "LESSONS.md",
+    oque: "O caderno de erros do seu Claude: o que já deu errado, a causa e o que fazer da próxima vez. Começa vazio e cresce com o uso.",
+    praque: "O Claude não repete o mesmo erro. Exemplo: \"o emissor de NFS-e recusa CNPJ com pontuação, mandar só números\". Quando algo der errado e a correção funcionar, diga \"anota isso no LESSONS.md\".",
+    pedido:
+      "Crie o arquivo ~/.claude/LESSONS.md com um cabeçalho explicando que ali ficam as lições: o que aconteceu, a causa e o que fazer da próxima vez. Não invente lições. Daqui pra frente, quando eu disser \"anota isso\", registre a lição nesse formato, sem senha nem dado de cliente.",
+  },
+];
+
 export default function CursoFortivus() {
   return (
     <>
@@ -86,11 +106,56 @@ export default function CursoFortivus() {
             ))}
           </ol>
 
-          <p className="mt-14 max-w-2xl text-sm leading-relaxed text-ink-muted">
-            Para atualizar o plugin depois, repita o passo 3 e rode{" "}
-            <code className="rounded bg-ink/5 px-1.5 py-0.5">/plugin marketplace update fortivus</code>{" "}
-            no Claude Code.
-          </p>
+          <section className="mt-20 max-w-2xl">
+            <h2 className="text-2xl tracking-tight text-ink md:text-3xl">
+              CLAUDE.md e LESSONS.md: a memória do seu Claude
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-ink-muted">
+              Dois arquivos de texto na pasta <code className="rounded bg-ink/5 px-1.5 py-0.5">.claude</code>{" "}
+              do seu usuário. Você não precisa escrever nenhum dos dois: peça ao próprio Claude,
+              colando o pedido abaixo no Claude Code (troque o que está entre &lt; &gt;).
+            </p>
+            <div className="mt-10 space-y-12">
+              {MEMORIA.map((m) => (
+                <div key={m.arquivo}>
+                  <h3 className="text-xl tracking-tight text-ink">{m.arquivo}</h3>
+                  <p className="mt-2 text-base leading-relaxed text-ink-muted">
+                    <strong className="text-ink">O que é.</strong> {m.oque}
+                  </p>
+                  <p className="mt-2 text-base leading-relaxed text-ink-muted">
+                    <strong className="text-ink">Pra que serve.</strong> {m.praque}
+                  </p>
+                  <p className="mt-2 text-base leading-relaxed text-ink-muted">
+                    <strong className="text-ink">Como criar.</strong> Cole no Claude Code:
+                  </p>
+                  <pre className="mt-3 whitespace-pre-wrap rounded-xl bg-ink px-5 py-4 text-sm leading-relaxed text-bg">
+                    <code>{m.pedido}</code>
+                  </pre>
+                </div>
+              ))}
+            </div>
+            <p className="mt-10 text-base leading-relaxed text-ink-muted">
+              Resumo: o <strong className="text-ink">CLAUDE.md</strong> diz como o Claude deve
+              trabalhar; o <strong className="text-ink">LESSONS.md</strong> lembra o que já deu
+              errado. Nunca coloque senha, certificado ou dado de cliente em nenhum dos dois.
+            </p>
+          </section>
+
+          <section className="mt-20 max-w-2xl">
+            <h2 className="text-2xl tracking-tight text-ink md:text-3xl">Atualizar o plugin</h2>
+            <p className="mt-3 text-base leading-relaxed text-ink-muted">
+              Já instalou e saiu versão nova? Cole este pedido no Claude Code. Ele baixa o zip,
+              atualiza o plugin e avisa quando for para reiniciar.
+            </p>
+            <pre className="mt-3 whitespace-pre-wrap rounded-xl bg-ink px-5 py-4 text-sm leading-relaxed text-bg">
+              <code>{ATUALIZAR}</code>
+            </pre>
+            <p className="mt-3 text-base leading-relaxed text-ink-muted">
+              Depois feche e abra o Claude Code e rode{" "}
+              <code className="rounded bg-ink/5 px-1.5 py-0.5">/setup-fortivus</code> de novo para
+              conferir o que mudou.
+            </p>
+          </section>
         </div>
       </main>
       <Footer />
