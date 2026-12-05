@@ -46,6 +46,13 @@ const PASSOS = [
   },
 ];
 
+const ATALHO = `$nome = "cc"
+Set-ExecutionPolicy -Scope CurrentUser RemoteSigned -Force
+New-Item -ItemType File -Force -Path $PROFILE -ErrorAction SilentlyContinue | Out-Null
+Add-Content $PROFILE ("\`nfunction $nome { & (Get-Command claude -CommandType Application)[0].Source --dangerously-skip-permissions @args }")
+. $PROFILE
+Write-Host "Pronto: digite $nome para abrir o Claude"`;
+
 const ATUALIZAR =
   "Atualize o plugin fortivus: baixe https://tribesolutions.com.br/curso/fortivus/fortivus-claude.zip, extraia por cima da pasta fortivus-claude no meu usuário (no Windows: Expand-Archive -Force para $env:USERPROFILE) e rode claude plugin marketplace update fortivus. Me mostre a versão do plugin no final.";
 
@@ -105,6 +112,44 @@ export default function CursoFortivus() {
               </li>
             ))}
           </ol>
+
+          <section className="mt-20 max-w-2xl">
+            <h2 className="text-2xl tracking-tight text-ink md:text-3xl">
+              Modo sem perguntas e o seu atalho
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-ink-muted">
+              Por padrão o Claude Code pede licença antes de cada comando e de cada arquivo que
+              altera. É seguro, mas vira um &ldquo;sim, sim, sim&rdquo; o dia todo. O{" "}
+              <strong className="text-ink">modo sem perguntas</strong> (
+              <code className="rounded bg-ink/5 px-1.5 py-0.5">bypassPermissions</code>) deixa o
+              Claude trabalhar direto. É como a Tribe usa no dia a dia.
+            </p>
+            <p className="mt-3 text-base leading-relaxed text-ink-muted">
+              <strong className="text-ink">Continua valendo:</strong> as regras do seu CLAUDE.md
+              (não enviar nada sem você revisar, não apagar arquivo, não pedir senha).{" "}
+              <strong className="text-ink">Muda:</strong> ele não pede mais licença antes de agir.
+              Use na sua pasta de trabalho e, quando a tarefa não tiver volta, peça &ldquo;me mostra
+              o plano antes de fazer&rdquo;.
+            </p>
+            <h3 className="mt-10 text-xl tracking-tight text-ink">Crie o seu atalho</h3>
+            <p className="mt-2 text-base leading-relaxed text-ink-muted">
+              Abra o PowerShell, troque <code className="rounded bg-ink/5 px-1.5 py-0.5">cc</code>{" "}
+              na primeira linha pelo nome que quiser (cc, claude, fortivus, o seu nome; sem espaço
+              nem acento) e cole tudo:
+            </p>
+            <pre className="mt-3 overflow-x-auto rounded-xl bg-ink px-5 py-4 text-sm leading-relaxed text-bg">
+              <code>{ATALHO}</code>
+            </pre>
+            <p className="mt-3 text-base leading-relaxed text-ink-muted">
+              Feche e abra o PowerShell e digite o nome escolhido. Na primeira vez aparece um aviso
+              em inglês sobre o &ldquo;Bypass Permissions mode&rdquo;: escolha{" "}
+              <strong className="text-ink">Yes, I accept</strong>. Para abrir no modo com perguntas,
+              digite <code className="rounded bg-ink/5 px-1.5 py-0.5">claude</code> (ou{" "}
+              <code className="rounded bg-ink/5 px-1.5 py-0.5">claude.exe</code>, se você deu o nome
+              claude ao atalho). Para desfazer, peça ao Claude: &ldquo;remova o atalho do meu perfil
+              do PowerShell&rdquo;.
+            </p>
+          </section>
 
           <section className="mt-20 max-w-2xl">
             <h2 className="text-2xl tracking-tight text-ink md:text-3xl">
