@@ -72,7 +72,10 @@ export function Hero() {
           className="rise h-20 w-auto md:h-22"
         />
 
-        <h1 className="mt-8 max-w-3xl text-balance text-4xl leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
+        {/* A pergunta é o título visual, mas não diz o que a Tribe faz. Para o
+            Google e para assistentes de IA o <h1> é a frase de baixo (mesmo
+            visual de antes, só trocou a tag). */}
+        <p className="mt-8 max-w-3xl font-display font-medium text-balance text-4xl leading-[1.1] tracking-tight text-ink sm:text-5xl md:text-6xl">
           {["Como", "podemos", "te"].map((word, i) => (
             <Fragment key={word}>
               <span
@@ -91,15 +94,15 @@ export function Hero() {
           >
             ajudar?
           </span>
-        </h1>
+        </p>
 
-        <p
-          className="rise mt-5 max-w-xl text-pretty text-base leading-relaxed text-ink-muted md:text-lg"
+        <h1
+          className="rise mt-5 max-w-xl font-sans font-normal tracking-normal text-pretty text-base leading-relaxed text-ink-muted md:text-lg"
           style={{ "--rise-delay": "750ms" } as React.CSSProperties}
         >
           Software sob medida e licitações inteligentes, feitos da Amazônia
           para o Brasil.
-        </p>
+        </h1>
 
         <form
           onSubmit={handleSubmit}

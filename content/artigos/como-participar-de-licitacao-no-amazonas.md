@@ -1,6 +1,6 @@
 ---
-title: "Como entrar no mundo da licitação no Amazonas"
-description: "Os três portais onde o dinheiro público circula no Amazonas, os cadastros que você precisa ter e por onde uma empresa pequena começa sem se enrolar."
+title: "Como participar de licitação no Amazonas: portais, cadastros e o primeiro passo"
+description: "Guia para vender ao governo no Amazonas: Compras.gov.br, e-Compras.AM e Portal de Compras de Manaus, os cadastros (SICAF, CRC), as certidões e por que começar pela dispensa eletrônica."
 resumo: "Os três portais, os três cadastros e o caminho mais curto pra primeira venda ao poder público daqui."
 date: "2026-07-14"
 keywords:
