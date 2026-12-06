@@ -1,5 +1,6 @@
 import type { Artigo } from "./artigos";
 import type { PaginaLicitacao } from "./licitacoes";
+import { WHATSAPP_NUMBER } from "./site";
 
 const SITE_URL = "https://tribesolutions.com.br";
 
@@ -7,9 +8,17 @@ const SITE_URL = "https://tribesolutions.com.br";
  * JSON-LD de LocalBusiness. Alimenta o Google com os sinais de negócio local
  * (endereço, telefone, área de atuação) que o HTML sozinho não transmite.
  *
- * Só entra aqui dado conferido: sem geo (não temos lat/long), sem sameAs
- * (não há perfil social), sem openingHours nem priceRange. Campo inventado
- * aqui vira informação errada no resultado de busca.
+ * Só entra aqui dado conferido: sem geo (não temos lat/long), sem
+ * openingHours nem priceRange. Campo inventado aqui vira informação errada no
+ * resultado de busca.
+ *
+ * Telefone = o WhatsApp comercial que todos os CTAs do site usam. Antes estava
+ * um (92) que não aparecia em lugar nenhum da página: NAP divergente confunde
+ * buscador e assistente de IA na hora de dizer "como falo com a Tribe".
+ *
+ * sameAs liga a marca aos perfis oficiais. É o que ajuda Google e LLMs a não
+ * confundirem "Tribe Solutions" com as outras "Tribe" (o GSC mostra buscas por
+ * "tribe academy", "tribal ai"...). Só entra perfil conferido no ar.
  */
 export const organizationJsonLd = {
   "@context": "https://schema.org",
@@ -23,8 +32,18 @@ export const organizationJsonLd = {
   image: `${SITE_URL}/og-banner.png`,
   description:
     "Desenvolvimento de software sob medida em Manaus: sistemas web, aplicativos mobile, infraestrutura cloud e automação via WhatsApp. Também fornecemos software e licenças para o setor público por licitação.",
-  telephone: "+55-92-99353-1716",
+  telephone: `+${WHATSAPP_NUMBER}`,
   email: "contato@tribesolutions.com.br",
+  contactPoint: {
+    "@type": "ContactPoint",
+    contactType: "sales",
+    telephone: `+${WHATSAPP_NUMBER}`,
+    email: "contato@tribesolutions.com.br",
+    availableLanguage: "Portuguese",
+    url: `https://wa.me/${WHATSAPP_NUMBER}`,
+  },
+  sameAs: ["https://www.instagram.com/tribesolutions_/"],
+  founder: { "@type": "Person", name: "Anderson Pimentel" },
   address: {
     "@type": "PostalAddress",
     streetAddress:
@@ -96,6 +115,7 @@ export function articleJsonLd(artigo: Artigo) {
     dateModified: artigo.updated ?? artigo.date,
     inLanguage: "pt-BR",
     keywords: artigo.keywords,
+    image: `${SITE_URL}/og-banner.png`,
     author: { "@id": `${SITE_URL}/#organization` },
     publisher: { "@id": `${SITE_URL}/#organization` },
   };
@@ -137,4 +157,68 @@ export function licitacaoJsonLd(p: PaginaLicitacao) {
     });
   }
   return { "@context": "https://schema.org", "@graph": grafo };
+}
+
+/**
+ * Trilha de navegação (Início > Seção > Página). Vira o caminho que o Google
+ * mostra no lugar da URL e diz a assistentes de IA onde a página se encaixa.
+ * `itens` são [nome, caminho] a partir da raiz, sem a Home.
+ */
+export function breadcrumbJsonLd(itens: [string, string][]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [["Início", "/"] as [string, string], ...itens].map(
+      ([name, caminho], i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name,
+        item: `${SITE_URL}${caminho}`,
+      }),
+    ),
+  };
+}
+
+/**
+ * JSON-LD de case: um Article sobre um projeto real, com o produto entregue
+ * como `about`. Número concreto do case (ex.: "8.257 registros varridos")
+ * é o tipo de frase que assistente de IA cita, então ele vai no headline.
+ */
+export function caseJsonLd(c: {
+  caminho: string;
+  titulo: string;
+  descricao: string;
+  produto: string;
+  categoria: string;
+}) {
+  const url = `${SITE_URL}${c.caminho}`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": `${url}#article`,
+        headline: c.titulo,
+        description: c.descricao,
+        url,
+        mainEntityOfPage: { "@type": "WebPage", "@id": url },
+        inLanguage: "pt-BR",
+        articleSection: "Cases",
+        author: { "@id": `${SITE_URL}/#organization` },
+        publisher: { "@id": `${SITE_URL}/#organization` },
+        image: `${SITE_URL}/og-banner.png`,
+        about: {
+          "@type": "SoftwareApplication",
+          name: c.produto,
+          applicationCategory: c.categoria,
+          creator: { "@id": `${SITE_URL}/#organization` },
+        },
+      },
+    ],
+  };
+}
+
+/** Converte JSON-LD em string segura para <script> (sem fechar a tag). */
+export function ldJson(dado: unknown) {
+  return JSON.stringify(dado).replace(/</g, "\\u003c");
 }

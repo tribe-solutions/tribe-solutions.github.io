@@ -7,7 +7,7 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 import { RaioXChat } from "@/components/RaioXChat";
 import { RaioXTopo } from "@/components/RaioXForm";
 const SITE_URL = "https://tribesolutions.com.br";
-import { waLink } from "@/lib/site";
+import { waLink, OG_IMAGE } from "@/lib/site";
 
 /**
  * Página do raio-x (PRD-raiox R7). Enquanto a API pública do R6
@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   description: DESCRICAO,
   alternates: { canonical: "/licitacoes/raio-x" },
   openGraph: {
+    images: [OG_IMAGE],
     type: "website",
     url: "/licitacoes/raio-x",
     title: "Raio-x de licitação pelo CNPJ · Tribe Solutions",

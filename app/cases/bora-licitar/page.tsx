@@ -8,6 +8,7 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 import { Funil } from "@/components/case/Funil";
 import { Fluxo } from "@/components/case/Fluxo";
 import { waLink } from "@/lib/site";
+import { breadcrumbJsonLd, caseJsonLd, ldJson } from "@/lib/structured-data";
 
 const TITULO = "Bora Licitar — 8.257 registros varridos, 10 chegaram na mesa";
 const DESCRICAO =
@@ -298,6 +299,30 @@ export default function BoraLicitarCase() {
         </section>
       </main>
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: ldJson(
+            caseJsonLd({
+              caminho: "/cases/bora-licitar/",
+              titulo: TITULO,
+              descricao: DESCRICAO,
+              produto: "Bora Licitar",
+              categoria: "BusinessApplication",
+            }),
+          ),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: ldJson(
+            breadcrumbJsonLd([
+              ["Bora Licitar", "/cases/bora-licitar/"],
+            ]),
+          ),
+        }}
+      />
     </>
   );
 }

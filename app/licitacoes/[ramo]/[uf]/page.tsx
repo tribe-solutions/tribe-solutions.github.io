@@ -7,7 +7,7 @@ import { Footer } from "@/components/Footer";
 import { buscarPagina, listarPaginas } from "@/lib/licitacoes";
 import { formatarData, formatarNumero } from "@/lib/formatar";
 import { licitacaoJsonLd } from "@/lib/structured-data";
-import { waLink } from "@/lib/site";
+import { waLink, OG_IMAGE } from "@/lib/site";
 
 type Props = { params: Promise<{ ramo: string; uf: string }> };
 
@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description: p.descricao,
     alternates: { canonical: url },
-    openGraph: { type: "website", url, title, description: p.descricao },
+    openGraph: { type: "website", url, title, description: p.descricao, images: [OG_IMAGE] },
   };
 }
 

@@ -13,6 +13,14 @@ export const metadata: Metadata = {
   description: "Passo a passo para instalar o Claude Code e o plugin da Fortivus.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/curso/fortivus" },
+  // Sem isto o link compartilhado no grupo da imersão herdava o título da home.
+  openGraph: {
+    type: "website",
+    url: "/curso/fortivus",
+    title: "Imersão de IA Fortivus: instalação",
+    description: "Passo a passo para instalar o Claude Code e o plugin da Fortivus.",
+    images: [{ url: "/og-banner.png", width: 1200, height: 630, alt: "Tribe Solutions" }],
+  },
 };
 
 const ZIP = "/curso/fortivus/fortivus-claude.zip";

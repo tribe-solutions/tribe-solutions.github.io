@@ -9,6 +9,7 @@ import {
   ConsultorioFormulario,
 } from "@/components/case/ConsultorioMockup";
 import { waLink } from "@/lib/site";
+import { breadcrumbJsonLd, caseJsonLd, ldJson } from "@/lib/structured-data";
 
 const TITULO =
   "Consultório Digital: um sistema desenhado pelo consultório, não pelo CRUD";
@@ -266,6 +267,30 @@ export default function ConsultorioDigitalCase() {
         </section>
       </main>
       <Footer />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: ldJson(
+            caseJsonLd({
+              caminho: "/cases/consultorio-digital/",
+              titulo: TITULO,
+              descricao: DESCRICAO,
+              produto: "Consultório Digital",
+              categoria: "HealthApplication",
+            }),
+          ),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: ldJson(
+            breadcrumbJsonLd([
+              ["Consultório Digital", "/cases/consultorio-digital/"],
+            ]),
+          ),
+        }}
+      />
     </>
   );
 }

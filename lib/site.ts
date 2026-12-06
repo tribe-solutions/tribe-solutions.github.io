@@ -42,3 +42,15 @@ export function waLink(message?: string, numero: string = WHATSAPP_NUMBER) {
   const text = message?.trim() ? `${GREETING}\n\n${message.trim()}` : GREETING;
   return `https://wa.me/${numero}?text=${encodeURIComponent(text)}`;
 }
+
+/**
+ * Imagem padrão de compartilhamento. No Next o `openGraph` de uma página
+ * SUBSTITUI o do layout (não faz merge): página que declara openGraph sem
+ * `images` vai pro WhatsApp/LinkedIn sem imagem.
+ */
+export const OG_IMAGE = {
+  url: "/og-banner.png",
+  width: 1200,
+  height: 630,
+  alt: "Tribe Solutions",
+};

@@ -3,8 +3,9 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
+import { listarArtigos } from "@/lib/artigos";
 import { listarPaginas } from "@/lib/licitacoes";
-import { waLink } from "@/lib/site";
+import { waLink, OG_IMAGE } from "@/lib/site";
 
 const DESCRICAO =
   "O que o governo compra do seu ramo no Amazonas e em Roraima, com número, período e fonte. Para pequena empresa que quer vender para o governo.";
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   description: DESCRICAO,
   alternates: { canonical: "/licitacoes" },
   openGraph: {
+    images: [OG_IMAGE],
     type: "website",
     url: "/licitacoes",
     title: "Licitação para pequenas empresas · Tribe Solutions",
@@ -23,6 +25,9 @@ export const metadata: Metadata = {
 
 export default function LicitacoesPage() {
   const paginas = listarPaginas();
+  // Os guias de licitação dão corpo à página (antes eram ~100 palavras, fina
+  // demais para ranquear) e ligam as landings de ramo aos artigos.
+  const guias = listarArtigos();
 
   return (
     <>
@@ -58,6 +63,31 @@ export default function LicitacoesPage() {
                 </li>
               ))}
             </ul>
+          )}
+
+          {guias.length > 0 && (
+            <section className="mx-auto mt-16 max-w-2xl">
+              <h2 className="text-2xl text-ink">Primeira vez vendendo para o governo?</h2>
+              <p className="mt-3 text-pretty leading-relaxed text-ink-muted">
+                Licitação não é só pregão de empresa grande. Boa parte das compras de prefeituras, secretarias e
+                universidades é dispensa eletrônica de valor baixo, com processo curto e pouca concorrência, e a lei
+                ainda dá vantagens a ME e EPP. O que separa quem vende de quem só assiste é estar cadastrado, com certidões em dia, e
+                saber onde as compras do seu ramo são publicadas. Estes guias explicam o caminho:
+              </p>
+              <ul className="mt-6 space-y-3">
+                {guias.map((a) => (
+                  <li key={a.slug}>
+                    <Link
+                      href={`/artigos/${a.slug}`}
+                      className="group block rounded-2xl border border-line p-5 transition-colors hover:border-forest-500"
+                    >
+                      <span className="font-medium text-ink group-hover:text-forest-700">{a.title}</span>
+                      <span className="mt-1 block text-sm text-ink-muted">{a.resumo ?? a.description}</span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
           )}
 
           <section className="mx-auto mt-14 max-w-2xl rounded-2xl border border-forest-500 p-6 text-center md:p-8">

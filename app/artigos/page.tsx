@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_IMAGE } from "@/lib/site";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { Nav } from "@/components/Nav";
@@ -12,6 +13,7 @@ export const metadata: Metadata = {
     "O que aprendemos operando licitação pública e automação com IA, escrito por quem está deste lado do balcão todo dia.",
   alternates: { canonical: "/artigos" },
   openGraph: {
+    images: [OG_IMAGE],
     type: "website",
     url: "/artigos",
     title: "Artigos · Tribe Solutions",

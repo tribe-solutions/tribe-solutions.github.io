@@ -6,7 +6,7 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { buscarArtigo, listarArtigos } from "@/lib/artigos";
 import { formatarData } from "@/lib/formatar";
-import { articleJsonLd } from "@/lib/structured-data";
+import { articleJsonLd, breadcrumbJsonLd, ldJson } from "@/lib/structured-data";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -32,6 +32,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: artigo.description,
       publishedTime: artigo.date,
       modifiedTime: artigo.updated ?? artigo.date,
+      // Repetido de propósito: no Next o openGraph do filho SUBSTITUI o do pai,
+      // não faz merge. Sem esta linha a página vai pro WhatsApp sem imagem.
+      images: [{ url: "/og-banner.png", width: 1200, height: 630, alt: "Tribe Solutions" }],
     },
   };
 }
@@ -75,6 +78,17 @@ export default async function ArtigoPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify(articleJsonLd(artigo)),
+        }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: ldJson(
+            breadcrumbJsonLd([
+              ["Artigos", "/artigos/"],
+              [artigo.title, `/artigos/${artigo.slug}/`],
+            ]),
+          ),
         }}
       />
     </>
