@@ -36,6 +36,7 @@ Não confundir com outras empresas chamadas "Tribe" (Tribe Academy, Tribal, Trib
 - [Desenvolvimento de software sob medida](${SITE}/#servicos): sistemas web (do MVP à plataforma SaaS), aplicativos mobile, infraestrutura cloud e automação de atendimento e processos via WhatsApp.
 - [Atenux](${SITE}/atenux/): plataforma de atendimento da Tribe. WhatsApp, Instagram e chat do site numa caixa de entrada só, com responsável por conversa e IA opcional.
 - [Licitações](${SITE}/#licitacoes): fornecimento de software e licenças para órgãos públicos e fundações de apoio, com assinatura ICP-Brasil. Mais de 40 licitações vencidas e mais de 11 FAPs e órgãos atendidos.
+- [Editais de licitação abertos](${SITE}/editais/): licitações abertas agora no Brasil, uma página por edital com órgão, valor estimado, prazo, itens e onde enviar a proposta (dados públicos do PNCP, atualizados várias vezes por dia).
 - [Raio-x de licitação pelo CNPJ](${SITE}/licitacoes/raio-x/): consulta grátis, pelo WhatsApp, de quanto o governo comprou do ramo da empresa no Amazonas e em Roraima.
 
 ## Cases
