@@ -9,6 +9,7 @@ import { Licitacoes } from "@/components/Licitacoes";
 import { Nav } from "@/components/Nav";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { Services } from "@/components/Services";
+import { Tucano } from "@/components/Tucano";
 import type { Metadata } from "next";
 
 /**
@@ -29,6 +30,7 @@ export default function Home() {
         <Hero />
         <Services />
         <Atenux />
+        <Tucano />
         <Cases />
         <Licitacoes />
         <About />

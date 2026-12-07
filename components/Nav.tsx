@@ -9,7 +9,7 @@ const links = [
   { href: "/#servicos", label: "Serviços" },
   { href: "/atenux", label: "Atenux" },
   { href: "/#cases", label: "Cases" },
-  { href: "/#licitacoes", label: "Licitações" },
+  { href: "/tucano", label: "Licitações" },
   { href: "/artigos", label: "Artigos" },
   { href: "/#sobre", label: "Sobre" },
 ];
