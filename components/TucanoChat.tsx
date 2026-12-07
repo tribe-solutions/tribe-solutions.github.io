@@ -9,7 +9,7 @@ import Image from "next/image";
  * isso. Só elementos que existem no WhatsApp: cabeçalho do grupo, bolhas, hora.
  */
 
-const LINK = "https://tucano.tribesolutions.com.br/f/7-2193-a81f3c";
+const LINK = "https://tucano.tribesolutions.com.br/f/2193";
 
 type Msg = { de: "tucano" | "eu"; hora: string; corpo: React.ReactNode };
 
