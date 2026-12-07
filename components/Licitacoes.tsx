@@ -1,4 +1,5 @@
-import { ArrowUpRight } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { waLink } from "@/lib/site";
 import { Fireflies } from "./Fireflies";
 
@@ -79,6 +80,14 @@ export function Licitacoes() {
                 ou por e-mail
               </a>
             </div>
+            <Link
+              href="/tucano"
+              data-umami-event="licitacoes-tucano"
+              className="group mt-6 inline-flex items-center gap-1.5 text-sm text-gold-300 transition-colors hover:text-bg"
+            >
+              Sua empresa quer vender para o governo? Conheça o Tucano
+              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
+            </Link>
           </div>
 
           <div
