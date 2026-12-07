@@ -90,7 +90,16 @@ export default function LicitacoesPage() {
             </section>
           )}
 
-          <section className="mx-auto mt-14 max-w-2xl rounded-2xl border border-forest-500 p-6 text-center md:p-8">
+          <p className="mx-auto mt-14 max-w-2xl text-center text-ink-muted">
+            {/* /editais/ não é do build estático: vem do Tucano pelo Worker do Cloudflare, por isso <a> e não <Link> */}
+            Quer ver o que está aberto hoje?{" "}
+            <a href="/editais/" className="underline">
+              Editais de licitação abertos, com valor, prazo e itens
+            </a>
+            .
+          </p>
+
+          <section className="mx-auto mt-8 max-w-2xl rounded-2xl border border-forest-500 p-6 text-center md:p-8">
             <h2 className="text-xl text-ink">Quanto a sua empresa deixou na mesa?</h2>
             <p className="mt-2 text-ink-muted">
               Mande o CNPJ no WhatsApp e receba o raio-x do seu ramo.{" "}

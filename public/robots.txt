@@ -21,3 +21,4 @@ Content-Signal: search=yes,ai-input=yes
 Allow: /
 
 Sitemap: https://tribesolutions.com.br/sitemap.xml
+Sitemap: https://tribesolutions.com.br/editais/sitemap.xml
