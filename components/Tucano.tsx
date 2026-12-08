@@ -1,11 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { TucanoChat } from "./TucanoChat";
-import { waLink } from "@/lib/site";
-
-export const WHATSAPP_TUCANO = waLink(
-  "Quero receber as licitações da minha empresa no WhatsApp (Tucano).",
-);
 
 const pontos = [
   "Todo dia, só os editais que combinam com o ramo da sua empresa",

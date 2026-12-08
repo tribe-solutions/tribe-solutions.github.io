@@ -1,10 +1,12 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { AtenuxInbox } from "./AtenuxInbox";
-import { ATENUX_WHATSAPP_NUMBER, waLink } from "@/lib/site";
+import { ATENUX_WHATSAPP_NUMBER } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 /** Cai no número oficial da Tribe, dentro da própria Atenux: o lead já é atendido pelo produto. */
-export const WHATSAPP_ATENUX = waLink(
+const WHATSAPP_ATENUX = waProps(
+  "SITE-ATENUX",
   "Quero conhecer a Atenux para o atendimento da minha empresa.",
   ATENUX_WHATSAPP_NUMBER,
 );
@@ -42,9 +44,7 @@ export function Atenux() {
             </ul>
             <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
               <a
-                href={WHATSAPP_ATENUX}
-                target="_blank"
-                rel="noopener"
+                {...WHATSAPP_ATENUX}
                 data-umami-event="atenux-whatsapp"
                 data-umami-event-origem="home"
                 className="inline-flex items-center gap-2 rounded-full bg-forest-500 px-6 py-3 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"
@@ -54,6 +54,7 @@ export function Atenux() {
               </a>
               <Link
                 href="/atenux"
+                data-umami-event="atenux-home-conhecer"
                 className="group inline-flex items-center gap-1.5 text-sm text-ink-muted transition-colors hover:text-ink"
               >
                 Como funciona

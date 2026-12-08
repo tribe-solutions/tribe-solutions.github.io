@@ -47,7 +47,7 @@ export const organizationJsonLd = {
   address: {
     "@type": "PostalAddress",
     streetAddress:
-      "Avenida Dr. Theomario Pinto da Costa, 811 — Sala 802, Edifício Skye Platinum Offices",
+      "Avenida Dr. Theomario Pinto da Costa, 811, Sala 802, Edifício Skye Platinum Offices",
     addressLocality: "Manaus",
     addressRegion: "AM",
     postalCode: "69050-055",

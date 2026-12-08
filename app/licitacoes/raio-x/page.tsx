@@ -7,7 +7,8 @@ import { ScrollReveal } from "@/components/ScrollReveal";
 import { RaioXChat } from "@/components/RaioXChat";
 import { RaioXTopo } from "@/components/RaioXForm";
 const SITE_URL = "https://tribesolutions.com.br";
-import { waLink, OG_IMAGE } from "@/lib/site";
+import { OG_IMAGE } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 /**
  * Página do raio-x (PRD-raiox R7). Enquanto a API pública do R6
@@ -88,9 +89,7 @@ const jsonLd = {
 function CtaWhatsApp({ local }: { local: string }) {
   return (
     <a
-      href={waLink("Quero meu raio-x")}
-      target="_blank"
-      rel="noopener"
+      {...waProps(`RAIOX-${local}`, "Quero meu raio-x")}
       data-umami-event="raiox-cta-whatsapp"
       data-umami-event-local={local}
       className="inline-flex items-center gap-2 rounded-full bg-forest-500 px-7 py-3.5 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"

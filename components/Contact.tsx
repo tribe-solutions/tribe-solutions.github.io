@@ -1,7 +1,5 @@
 import { Mail, Phone, MapPin } from "lucide-react";
-import { waLink } from "@/lib/site";
-
-const WHATSAPP_HREF = waLink();
+import { waProps } from "@/lib/whatsapp";
 
 export function Contact() {
   return (
@@ -18,9 +16,7 @@ export function Contact() {
 
           <div className="mt-10 flex w-full flex-col gap-3 sm:flex-row sm:justify-center">
             <a
-              href={WHATSAPP_HREF}
-              target="_blank"
-              rel="noopener"
+              {...waProps("SITE-CONTATO")}
               data-umami-event="contato-whatsapp"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-medium text-bg transition-colors hover:bg-forest-700"
             >
@@ -40,7 +36,7 @@ export function Contact() {
           <div className="mt-10 flex items-start gap-3 text-sm text-ink-muted">
             <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-ink-faint" strokeWidth={1.75} />
             <span className="text-left">
-              Av. Dr. Theomario Pinto da Costa, 811 — Sala 802
+              Av. Dr. Theomario Pinto da Costa, 811, Sala 802
               <br />
               Skye Platinum Offices, Chapada · Manaus / AM
             </span>

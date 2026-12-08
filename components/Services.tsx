@@ -6,7 +6,7 @@ import {
   Gavel,
   ShoppingBag,
 } from "lucide-react";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 const services = [
   {
@@ -58,9 +58,7 @@ export function Services() {
           {services.map(({ icon: Icon, label, message }, i) => (
             <a
               key={label}
-              href={waLink(message)}
-              target="_blank"
-              rel="noopener"
+              {...waProps("SITE-SERVICOS", message)}
               data-umami-event="servico-whatsapp"
               data-umami-event-servico={label}
               data-reveal

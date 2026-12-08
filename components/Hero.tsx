@@ -10,7 +10,8 @@ import {
   Gavel,
 } from "lucide-react";
 import { JungleBackdrop } from "./JungleBackdrop";
-import { trackEvent, waLink } from "@/lib/site";
+import { trackEvent } from "@/lib/site";
+import { comAtribuicao, waLink } from "@/lib/whatsapp";
 
 const prompts: { icon: typeof Code2; label: string; message: string }[] = [
   {
@@ -37,8 +38,8 @@ const prompts: { icon: typeof Code2; label: string; message: string }[] = [
   },
 ];
 
-function openWhatsApp(text: string) {
-  window.open(waLink(text), "_blank", "noopener,noreferrer");
+function openWhatsApp(codigo: string, text: string) {
+  window.open(comAtribuicao(waLink(codigo, text)), "_blank", "noopener,noreferrer");
 }
 
 export function Hero() {
@@ -46,8 +47,11 @@ export function Hero() {
 
   function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    trackEvent("hero-form-whatsapp", { preenchido: value.trim().length > 0 });
-    openWhatsApp(value);
+    trackEvent("hero-form-whatsapp", {
+      preenchido: value.trim().length > 0,
+      codigo: "SITE-HERO-FORM",
+    });
+    openWhatsApp("SITE-HERO-FORM", value);
   }
 
   return (
@@ -140,8 +144,8 @@ export function Hero() {
               key={label}
               type="button"
               onClick={() => {
-                trackEvent("hero-chip-whatsapp", { chip: label });
-                openWhatsApp(message);
+                trackEvent("hero-chip-whatsapp", { chip: label, codigo: "SITE-HERO-CHIP" });
+                openWhatsApp("SITE-HERO-CHIP", message);
               }}
               className="inline-flex items-center gap-2 rounded-full border border-line bg-bg-elevated px-3.5 py-2 text-sm text-ink-muted transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:border-forest-500 hover:bg-forest-50 hover:text-ink"
             >

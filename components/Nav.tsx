@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 /** Âncoras com "/" na frente: o Nav também roda em /artigos, onde
  *  "#servicos" sozinho não teria pra onde rolar. */
@@ -20,7 +20,7 @@ export function Nav() {
       <div className="container-tight flex h-16 items-center justify-between">
         {/* O logotipo já traz o símbolo dentro do "R": aqui ele entra
             inteiro, sem repetir o nome em texto ao lado. */}
-        <Link href="/" className="flex items-center" aria-label="Tribe Solutions — início">
+        <Link href="/" className="flex items-center" aria-label="Tribe Solutions, início">
           <Image
             src="/wordmark.webp"
             alt="Tribe Solutions"
@@ -36,6 +36,8 @@ export function Nav() {
             <Link
               key={l.href}
               href={l.href}
+              data-umami-event="nav-link"
+              data-umami-event-alvo={l.label}
               className="text-sm text-ink-muted transition-colors hover:text-ink"
             >
               {l.label}
@@ -51,9 +53,7 @@ export function Nav() {
             Artigos
           </Link>
           <a
-            href={waLink()}
-            target="_blank"
-            rel="noopener"
+            {...waProps("SITE-NAV")}
             data-umami-event="nav-conversar"
             className="group inline-flex items-center gap-1.5 rounded-full border border-ink bg-ink px-4 py-2 text-sm font-medium text-bg transition-colors hover:bg-forest-700 hover:border-forest-700"
           >

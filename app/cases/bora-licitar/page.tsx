@@ -7,15 +7,15 @@ import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { Funil } from "@/components/case/Funil";
 import { Fluxo } from "@/components/case/Fluxo";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 import { breadcrumbJsonLd, caseJsonLd, ldJson } from "@/lib/structured-data";
 
-const TITULO = "Bora Licitar — 8.257 registros varridos, 10 chegaram na mesa";
+const TITULO = "Bora Licitar: 8.257 registros varridos, 10 chegaram na mesa";
 const DESCRICAO =
   "Onze agentes de IA com nome de lenda amazônica varrem, triam, orçam, assinam e aprendem. Dois portões humanos. Três pessoas operam.";
 
 export const metadata: Metadata = {
-  title: "Bora Licitar — 11 agentes de IA em licitação pública",
+  title: "Bora Licitar: 11 agentes de IA em licitação pública",
   description: DESCRICAO,
   alternates: { canonical: "/cases/bora-licitar" },
   openGraph: {
@@ -66,7 +66,7 @@ const PRINTS = [
     src: "/cases/bora-licitar/board-delivery.webp",
     alt: "Reconstrução do board de entrega da Tribe, com cards de exemplo",
     legenda:
-      "Ganhou, e a entrega nasce sozinha do outro lado — da ordem de fornecimento até o pagamento e o monitoramento da vigência. Reconstrução com dados de exemplo: os cards reais trazem cliente, processo e valor contratado.",
+      "Ganhou, e a entrega nasce sozinha do outro lado: da ordem de fornecimento até o pagamento e o monitoramento da vigência. Reconstrução com dados de exemplo: os cards reais trazem cliente, processo e valor contratado.",
     largura: 1920,
     altura: 466,
   },
@@ -118,7 +118,7 @@ export default function BoraLicitarCase() {
               className="h-[16rem] w-full bg-[#0b1020] object-cover object-[center_84%] sm:h-[20rem] lg:h-[27rem]"
             />
             <figcaption className="container-tight mt-3 text-sm text-ink-faint">
-              O Escritório da Floresta — a tela que a equipe usa para ver a frota inteira de
+              O Escritório da Floresta, a tela que a equipe usa para ver a frota inteira de
               uma vez.{" "}
               <a
                 href="https://kanban.boralicitar.com/agentes/escritorio.html"
@@ -261,7 +261,7 @@ export default function BoraLicitarCase() {
                 <p className="mt-5 text-lg leading-relaxed text-ink-muted">
                   Uma operação de licitação convencional resolve isso com equipe de triagem:
                   gente lendo edital, montando planilha, conferindo prazo. É a razão de a
-                  maior parte das empresas pequenas simplesmente não participar — a folha não
+                  maior parte das empresas pequenas simplesmente não participar: a folha não
                   fecha antes da primeira licitação ganha.
                 </p>
                 <p className="mt-4 text-lg leading-relaxed text-ink-muted">
@@ -278,14 +278,13 @@ export default function BoraLicitarCase() {
                   A mecânica não tem nada de específico de licitação: chega volume, alguém
                   lê, calcula e decide, e o resultado precisa voltar para melhorar a próxima.
                   Pedido que chega por WhatsApp e é digitado à mão, ordem de serviço em papel,
-                  orçamento que depende de uma pessoa só — é o mesmo desenho com outro nome.
+                  orçamento que depende de uma pessoa só: é o mesmo desenho com outro nome.
                 </p>
                 <a
-                  href={waLink(
+                  {...waProps(
+                    "SITE-CASE-BORA-LICITAR",
                     "Vi o case do Bora Licitar e queria conversar sobre automatizar um processo aqui.",
                   )}
-                  target="_blank"
-                  rel="noopener"
                   data-umami-event="case-whatsapp"
                   data-umami-event-case="bora-licitar"
                   className="mt-8 inline-flex items-center gap-2 rounded-full bg-forest-500 px-7 py-3.5 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"

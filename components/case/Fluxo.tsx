@@ -118,7 +118,7 @@ export function Fluxo() {
         n={1}
         agente="Tucunaré"
         titulo="Participar ou não"
-        texto="Monta a decisão inteira — retorno, prazo, capacidade de entrega, risco financeiro — e para. Quem aperta Go ou No-Go é uma pessoa. É a decisão que compromete caixa e agenda."
+        texto="Monta a decisão inteira (retorno, prazo, capacidade de entrega, risco financeiro) e para. Quem aperta Go ou No-Go é uma pessoa. É a decisão que compromete caixa e agenda."
       />
 
       <ol className="relative border-l border-bg/15 [&>li]:ml-3">
@@ -131,7 +131,7 @@ export function Fluxo() {
         n={2}
         agente="Tucuxi"
         titulo="Enviar ou não"
-        texto="Preenche a resposta no portal do órgão, anexa o PDF assinado e salva como rascunho. Aí trava. Proposta enviada não volta atrás — então o robô nunca aperta esse botão sozinho."
+        texto="Preenche a resposta no portal do órgão, anexa o PDF assinado e salva como rascunho. Aí trava. Proposta enviada não volta atrás, então o robô nunca aperta esse botão sozinho."
       />
 
       <div

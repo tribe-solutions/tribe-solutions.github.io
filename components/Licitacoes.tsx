@@ -1,9 +1,10 @@
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 import { Fireflies } from "./Fireflies";
 
-const WHATSAPP_LICITACOES = waLink(
+const WHATSAPP_LICITACOES = waProps(
+  "SITE-LICITACOES",
   "Quero conversar sobre vender software/licenças por licitação pública.",
 );
 
@@ -63,9 +64,7 @@ export function Licitacoes() {
 
             <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-3">
               <a
-                href={WHATSAPP_LICITACOES}
-                target="_blank"
-                rel="noopener"
+                {...WHATSAPP_LICITACOES}
                 data-umami-event="licitacoes-whatsapp"
                 className="group inline-flex items-center gap-1.5 rounded-full border border-gold-500/60 px-5 py-2.5 text-sm font-medium text-gold-300 transition-colors hover:border-gold-300 hover:bg-gold-500/10"
               >
