@@ -3,6 +3,8 @@ import Script from "next/script";
 import { Inter, Fraunces } from "next/font/google";
 import { UMAMI_HOST, UMAMI_WEBSITE_ID } from "@/lib/site";
 import { organizationJsonLd } from "@/lib/structured-data";
+import { WhatsAppAtribuicao } from "@/components/WhatsAppAtribuicao";
+import { WhatsAppFlutuante } from "@/components/WhatsAppFlutuante";
 import "./globals.css";
 
 const inter = Inter({
@@ -22,7 +24,7 @@ const fraunces = Fraunces({
 export const metadata: Metadata = {
   metadataBase: new URL("https://tribesolutions.com.br"),
   title: {
-    default: "Tribe Solutions — Software sob medida & licitações inteligentes",
+    default: "Tribe Solutions | Software sob medida e licitações inteligentes",
     template: "%s · Tribe Solutions",
   },
   description:
@@ -45,7 +47,7 @@ export const metadata: Metadata = {
     locale: "pt_BR",
     url: "https://tribesolutions.com.br",
     siteName: "Tribe Solutions",
-    title: "Tribe Solutions — Software sob medida & licitações inteligentes",
+    title: "Tribe Solutions | Software sob medida e licitações inteligentes",
     description:
       "Sistemas web, apps e plataformas SaaS com rigor técnico de big tech, sem o custo de uma. Base em Manaus, atuação no Brasil todo.",
     images: [
@@ -53,14 +55,14 @@ export const metadata: Metadata = {
         url: "/og-banner.png",
         width: 1200,
         height: 630,
-        alt: "Tech Tribe Solutions",
+        alt: "Tribe Solutions",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Tribe Solutions",
-    description: "Software sob medida & licitações inteligentes",
+    description: "Software sob medida e licitações inteligentes",
     images: ["/og-banner.png"],
   },
   icons: {
@@ -84,6 +86,8 @@ export default function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         {children}
+        <WhatsAppFlutuante />
+        <WhatsAppAtribuicao />
         <Script src="/webchat.js" strategy="afterInteractive" />
         <script
           type="application/ld+json"

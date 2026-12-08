@@ -7,7 +7,8 @@ import { Footer } from "@/components/Footer";
 import { buscarPagina, listarPaginas } from "@/lib/licitacoes";
 import { formatarData, formatarNumero } from "@/lib/formatar";
 import { licitacaoJsonLd } from "@/lib/structured-data";
-import { waLink, OG_IMAGE } from "@/lib/site";
+import { OG_IMAGE } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 type Props = { params: Promise<{ ramo: string; uf: string }> };
 
@@ -124,9 +125,7 @@ export default async function LicitacaoRamoUfPage({ params }: Props) {
               Mande o CNPJ no WhatsApp e receba o raio-x do seu ramo: o que o governo comprou e o que está aberto agora.
             </p>
             <a
-              href={waLink("Quero meu raio-x")}
-              target="_blank"
-              rel="noopener"
+              {...waProps(`LICITACOES-${p.ramo}-${p.uf}`, "Quero meu raio-x")}
               data-umami-event="licitacoes-cta-raiox"
               data-umami-event-pagina={`${p.ramo}/${p.uf}`}
               className="mt-5 inline-flex items-center gap-1 font-medium text-forest-500"

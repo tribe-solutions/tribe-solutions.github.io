@@ -39,7 +39,7 @@ export default function ArtigosPage() {
             </h1>
             <p className="mt-5 text-pretty text-base leading-relaxed text-ink-muted md:text-lg">
               Licitação pública e automação com IA, escritos por quem está deste
-              lado do balcão todo dia — não por quem leu sobre o assunto.
+              lado do balcão todo dia, não por quem leu sobre o assunto.
             </p>
           </header>
 

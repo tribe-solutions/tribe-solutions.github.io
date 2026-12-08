@@ -12,7 +12,7 @@ import {
   MapPin,
   MessageCircle,
 } from "lucide-react";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 import { listarArtigos } from "@/lib/artigos";
 
 /**
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 };
 
 /** Mensagem distinta da do site: na chegada do WhatsApp dá pra saber que veio da bio. */
-const WHATSAPP_HREF = waLink("Vim pelo link da bio do Instagram.");
+const WHATSAPP = waProps("LINKS-BIO", "Vim pelo link da bio do Instagram.");
 
 type Item = {
   alvo: string;
@@ -153,9 +153,7 @@ export default function LinksPage() {
       </header>
 
       <a
-        href={WHATSAPP_HREF}
-        target="_blank"
-        rel="noopener"
+        {...WHATSAPP}
         data-umami-event="links-clique"
         data-umami-event-alvo="whatsapp"
         className="mt-8 flex items-center justify-center gap-2 rounded-full bg-ink px-6 py-4 font-medium text-bg transition-colors hover:bg-forest-700"

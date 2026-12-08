@@ -15,7 +15,7 @@ import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { TucanoChat } from "@/components/TucanoChat";
 import { TucanoVideo } from "@/components/TucanoVideo";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 const TITULO = "Tucano: as licitações da sua empresa, no seu WhatsApp";
 const DESCRICAO =
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
 };
 
 /** Mensagem própria da página: na chegada dá pra saber que o lead veio daqui. */
-const WHATSAPP = waLink("Vi a página do Tucano e quero receber as licitações da minha empresa no WhatsApp.");
+const WHATSAPP = waProps("TUCANO-PAGINA", "Vi a página do Tucano e quero receber as licitações da minha empresa no WhatsApp.");
 const PAINEL = "https://tucano.tribesolutions.com.br/";
 
 const passos = [
@@ -144,9 +144,7 @@ export default function TucanoPage() {
                 </p>
                 <div className="mt-9 flex flex-wrap items-center gap-x-6 gap-y-3">
                   <a
-                    href={WHATSAPP}
-                    target="_blank"
-                    rel="noopener"
+                    {...WHATSAPP}
                     data-umami-event="tucano-whatsapp"
                     data-umami-event-origem="pagina-topo"
                     className="inline-flex items-center gap-2 rounded-full bg-forest-500 px-7 py-3.5 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"
@@ -309,9 +307,7 @@ export default function TucanoPage() {
                 </p>
                 <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
                   <a
-                    href={WHATSAPP}
-                    target="_blank"
-                    rel="noopener"
+                    {...WHATSAPP}
                     data-umami-event="tucano-whatsapp"
                     data-umami-event-origem="pagina-fim"
                     className="inline-flex items-center gap-2 rounded-full bg-forest-500 px-7 py-3.5 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"

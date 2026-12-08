@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, Loader2, Search } from "lucide-react";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 /**
  * Campo de CNPJ da página do raio-x: chama a API pública do R6
@@ -184,7 +184,8 @@ export function RaioXTopo({
   const mesa = g ? naMesa(g) : null;
   const ab =
     g?.abertas && g.abertas.dispensa + g.abertas.pregao > 0 ? g.abertas : null;
-  const zap = waLink(
+  const zap = waProps(
+    "RAIOX-RESULTADO",
     ab
       ? `Fiz o raio-x no site (CNPJ ${cnpj}) e vi ${ab.dispensa + ab.pregao} compras abertas do meu ramo. Quero participar`
       : mesa && mesa.falta > 0
@@ -230,9 +231,7 @@ export function RaioXTopo({
         <p className="mt-4 text-sm text-ink-faint">
           Prefere pelo WhatsApp?{" "}
           <a
-            href={waLink("Quero meu raio-x")}
-            target="_blank"
-            rel="noopener"
+            {...waProps("RAIOX-TOPO", "Quero meu raio-x")}
             data-umami-event="raiox-cta-whatsapp"
             data-umami-event-local="topo"
             className="text-forest-500 underline underline-offset-2"
@@ -398,9 +397,7 @@ export function RaioXTopo({
                 )}
                 <div className="mt-5 flex flex-wrap items-center justify-between gap-3">
                   <a
-                    href={zap}
-                    target="_blank"
-                    rel="noopener"
+                    {...zap}
                     data-umami-event="raiox-cta-whatsapp"
                     data-umami-event-local="resultado"
                     data-umami-event-na-mesa={

@@ -8,7 +8,7 @@ import {
   ConsultorioDashboard,
   ConsultorioFormulario,
 } from "@/components/case/ConsultorioMockup";
-import { waLink } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 import { breadcrumbJsonLd, caseJsonLd, ldJson } from "@/lib/structured-data";
 
 const TITULO =
@@ -249,11 +249,10 @@ export default function ConsultorioDigitalCase() {
                   chegou, e é ali que dá para começar.
                 </p>
                 <a
-                  href={waLink(
+                  {...waProps(
+                    "SITE-CASE-CONSULTORIO",
                     "Vi o case do Consultório Digital e queria conversar sobre um sistema sob medida.",
                   )}
-                  target="_blank"
-                  rel="noopener"
                   data-umami-event="case-whatsapp"
                   data-umami-event-case="consultorio-digital"
                   className="mt-8 inline-flex items-center gap-2 rounded-full bg-forest-500 px-7 py-3.5 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"

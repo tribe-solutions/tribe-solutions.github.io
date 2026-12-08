@@ -5,7 +5,8 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { listarArtigos } from "@/lib/artigos";
 import { listarPaginas } from "@/lib/licitacoes";
-import { waLink, OG_IMAGE } from "@/lib/site";
+import { OG_IMAGE } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 const DESCRICAO =
   "O que o governo compra do seu ramo no Amazonas e em Roraima, com número, período e fonte. Para pequena empresa que quer vender para o governo.";
@@ -108,9 +109,7 @@ export default function LicitacoesPage() {
               </Link>
             </p>
             <a
-              href={waLink("Quero meu raio-x")}
-              target="_blank"
-              rel="noopener"
+              {...waProps("LICITACOES-INDICE", "Quero meu raio-x")}
               data-umami-event="licitacoes-cta-raiox"
               data-umami-event-pagina="licitacoes"
               className="mt-5 inline-flex items-center gap-1 font-medium text-forest-500"

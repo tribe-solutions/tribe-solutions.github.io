@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 import MarkdownIt from "markdown-it";
-import { waLink } from "./site";
+import { normalizarCodigo, waLink } from "./whatsapp";
 
 const DIR = path.join(process.cwd(), "content/artigos");
 
@@ -63,10 +63,11 @@ function parse(slug: string): Artigo {
  * separa qual deles converte.
  */
 function resolverCta(html: string, slug: string, titulo: string): string {
-  const href = waLink(`Li o artigo "${titulo}" e queria conversar.`);
+  const codigo = normalizarCodigo(`ARTIGO-${slug}`);
+  const href = waLink(codigo, `Li o artigo "${titulo}" e queria conversar.`);
   return html.replace(
     /href="#whatsapp"/g,
-    `href="${href}" target="_blank" rel="noopener" data-umami-event="artigo-cta-whatsapp" data-umami-event-artigo="${slug}"`,
+    `href="${href}" target="_blank" rel="noopener" data-umami-event="artigo-cta-whatsapp" data-umami-event-artigo="${slug}" data-umami-event-codigo="${codigo}"`,
   );
 }
 

@@ -14,7 +14,8 @@ import { Nav } from "@/components/Nav";
 import { Footer } from "@/components/Footer";
 import { ScrollReveal } from "@/components/ScrollReveal";
 import { AtenuxInbox } from "@/components/AtenuxInbox";
-import { ATENUX_WHATSAPP_NUMBER, waLink } from "@/lib/site";
+import { ATENUX_WHATSAPP_NUMBER } from "@/lib/site";
+import { waProps } from "@/lib/whatsapp";
 
 const TITULO = "Atenux: o time inteiro atendendo no mesmo WhatsApp";
 const DESCRICAO =
@@ -35,7 +36,8 @@ export const metadata: Metadata = {
 };
 
 /** Mensagem própria da página: na chegada dá pra saber que veio daqui e não da home. */
-const WHATSAPP = waLink(
+const WHATSAPP = waProps(
+  "ATENUX-PAGINA",
   "Vi a página da Atenux no site e queria ver como ficaria o atendimento aqui.",
   ATENUX_WHATSAPP_NUMBER,
 );
@@ -149,9 +151,7 @@ export default function AtenuxPage() {
                   pode acolher o cliente fora do horário.
                 </p>
                 <a
-                  href={WHATSAPP}
-                  target="_blank"
-                  rel="noopener"
+                  {...WHATSAPP}
                   data-umami-event="atenux-whatsapp"
                   data-umami-event-origem="pagina-topo"
                   className="mt-9 inline-flex items-center gap-2 rounded-full bg-forest-500 px-7 py-3.5 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"
@@ -279,9 +279,7 @@ export default function AtenuxPage() {
                   responde o WhatsApp: fica mais fácil de ver o que muda na rotina.
                 </p>
                 <a
-                  href={WHATSAPP}
-                  target="_blank"
-                  rel="noopener"
+                  {...WHATSAPP}
                   data-umami-event="atenux-whatsapp"
                   data-umami-event-origem="pagina-fim"
                   className="mt-8 inline-flex items-center gap-2 rounded-full bg-forest-500 px-7 py-3.5 text-sm font-medium text-bg transition-all duration-300 ease-out-quart hover:-translate-y-0.5 hover:bg-forest-700"

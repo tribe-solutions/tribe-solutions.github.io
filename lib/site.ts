@@ -15,14 +15,6 @@ export const ATENUX_WHATSAPP_NUMBER = WHATSAPP_NUMBER;
 export const UMAMI_HOST = "https://analytics.boracorrerbrasil.com.br";
 export const UMAMI_WEBSITE_ID = "3f86e85e-0fd7-42be-a4bc-66cb2aaebec8";
 
-/**
- * Primeira linha de toda conversa aberta pelo site. Nomeia a origem de propósito:
- * é por ela que se sabe, na chegada da mensagem, que o lead veio da landing e
- * não de indicação, licitação ou prospecção.
- */
-const GREETING =
-  "Olá! Cheguei pelo site da Tribe Solutions (tribesolutions.com.br).";
-
 declare global {
   interface Window {
     umami?: { track: (event: string, data?: Record<string, unknown>) => void };
@@ -35,12 +27,6 @@ declare global {
  */
 export function trackEvent(event: string, data?: Record<string, unknown>) {
   window.umami?.track(event, data);
-}
-
-/** Monta o link wa.me com a saudação padrão + mensagem opcional. */
-export function waLink(message?: string, numero: string = WHATSAPP_NUMBER) {
-  const text = message?.trim() ? `${GREETING}\n\n${message.trim()}` : GREETING;
-  return `https://wa.me/${numero}?text=${encodeURIComponent(text)}`;
 }
 
 /**
