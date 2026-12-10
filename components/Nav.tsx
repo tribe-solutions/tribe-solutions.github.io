@@ -5,11 +5,13 @@ import { waProps } from "@/lib/whatsapp";
 
 /** Âncoras com "/" na frente: o Nav também roda em /artigos, onde
  *  "#servicos" sozinho não teria pra onde rolar. */
-const links = [
+const links: { href: string; label: string; externo?: boolean }[] = [
   { href: "/#servicos", label: "Serviços" },
   { href: "/atenux", label: "Atenux" },
   { href: "/#cases", label: "Cases" },
   { href: "/tucano", label: "Licitações" },
+  // /editais/ não é do build estático (vem do Tucano pelo Worker): <a>, não <Link>
+  { href: "/editais/", label: "Editais", externo: true },
   { href: "/artigos", label: "Artigos" },
   { href: "/#sobre", label: "Sobre" },
 ];
@@ -32,26 +34,41 @@ export function Nav() {
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
-          {links.map((l) => (
-            <Link
-              key={l.href}
-              href={l.href}
-              data-umami-event="nav-link"
-              data-umami-event-alvo={l.label}
-              className="text-sm text-ink-muted transition-colors hover:text-ink"
-            >
-              {l.label}
-            </Link>
-          ))}
+          {links.map((l) =>
+            l.externo ? (
+              <a
+                key={l.href}
+                href={l.href}
+                data-umami-event="nav-link"
+                data-umami-event-alvo={l.label}
+                className="text-sm text-ink-muted transition-colors hover:text-ink"
+              >
+                {l.label}
+              </a>
+            ) : (
+              <Link
+                key={l.href}
+                href={l.href}
+                data-umami-event="nav-link"
+                data-umami-event-alvo={l.label}
+                className="text-sm text-ink-muted transition-colors hover:text-ink"
+              >
+                {l.label}
+              </Link>
+            ),
+          )}
         </nav>
 
         <div className="flex items-center gap-4">
-          <Link
-            href="/artigos"
+          {/* no celular, o atalho é pros editais (Artigos segue no rodapé) */}
+          <a
+            href="/editais/"
+            data-umami-event="nav-link"
+            data-umami-event-alvo="Editais"
             className="text-sm text-ink-muted transition-colors hover:text-ink md:hidden"
           >
-            Artigos
-          </Link>
+            Editais
+          </a>
           <a
             {...waProps("SITE-NAV")}
             data-umami-event="nav-conversar"

@@ -78,6 +78,8 @@ Se eu tivesse que resumir a ordem:
 
 O passo 3 é o que mais consome tempo — e é o assunto de [como buscar novas licitações](/artigos/como-encontrar-licitacoes/), onde entramos no PNCP e no problema de descobrir o que foi publicado antes que o prazo feche.
 
+Quer ver o que está aberto agora? A lista de [editais abertos no Amazonas](/editais/am/) é atualizada várias vezes por dia, com valor, prazo, plataforma e o PDF de cada edital, e mostra quem ganhou os que já fecharam.
+
 ---
 
 *A Tribe desenvolve software sob medida e vende pro setor público por licitação — ou seja, operamos deste lado do balcão todo dia. Se você quer conversar sobre desenvolvimento, automação ou sobre entrar nesse mercado, [chama a gente no WhatsApp](#whatsapp).*
