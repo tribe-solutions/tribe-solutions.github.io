@@ -5,7 +5,7 @@
   "uf_nome": "Amazonas",
   "descricao": "Como acompanhar licitações de medicamentos no Amazonas e o que conferir no edital antes de decidir se vale participar.",
   "abertura": "Vender medicamento para o governo no Amazonas pede atenção a detalhes que não aparecem no título do edital. Distância, logística e prazo de entrega pesam muito, principalmente fora de Manaus.\n\nAntes de gastar tempo com uma proposta, vale conferir quatro coisas:\n\nO objeto e os itens. O nome do medicamento, a concentração e a forma de apresentação precisam bater com o que você consegue fornecer. O prazo de entrega. Entregar em Manaus é uma conta. Entregar no interior é outra. Os documentos exigidos. Cada edital lista o que o licitante precisa apresentar. Leia essa parte primeiro. O histórico do órgão. Vale ver se o comprador já comprou o mesmo item antes.\n\nO mesmo raciocínio serve para quem está em Roraima e olha editais do Amazonas, ou para uma empresa de Boa Vista que quer entender como esse mercado funciona.\n\nO raio-x grátis olha o seu ramo e mostra onde existe oportunidade para você. Depois, a mensalidade é pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-10",
   "periodo": {
     "inicio": "2026-01-02",
     "fim": "2026-10-31"
@@ -14,11 +14,11 @@
     "nome": "PNCP (Portal Nacional de Contratações Públicas)",
     "url": "https://pncp.gov.br"
   },
-  "total_itens": 3140,
+  "total_itens": 3190,
   "numeros": [
     {
       "rotulo": "itens publicados por órgãos públicos",
-      "valor": 3140,
+      "valor": 3190,
       "formato": "inteiro"
     },
     {
@@ -27,36 +27,17 @@
       "formato": "inteiro"
     },
     {
-      "rotulo": "valor estimado dos 2265 itens homologados",
-      "valor": 631248898,
+      "rotulo": "valor estimado dos 2299 itens homologados",
+      "valor": 631722894,
       "formato": "reais"
     },
     {
       "rotulo": "itens que terminaram sem vencedor (desertos ou fracassados)",
-      "valor": 443,
+      "valor": 445,
       "formato": "inteiro"
     }
   ],
-  "compras_abertas": [
-    {
-      "orgao": "Fundacao Hospital Adriano Jorge",
-      "objeto": "Aq. de material farmacológico - FHAJ",
-      "prazo": "2026-12-11",
-      "url": "https://pncp.gov.br/app/editais/06168092000108/2026/171"
-    },
-    {
-      "orgao": "Municipio de Beruri",
-      "objeto": "[LICITANET] - PROCESSO LICITATÓRIO PARA EEVENTUAL AQUISIÇÃO DE MEDICAMENTO CONTROLADO, PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE SAÚDE DO MUNICÍPIO DE BERURI.",
-      "prazo": "2026-12-17",
-      "url": "https://pncp.gov.br/app/editais/04628111000106/2026/52"
-    },
-    {
-      "orgao": "Manaus Secretaria Municipal de Saude",
-      "objeto": "RP - Aquisição de Material Farmacológico (Dexametasona, Amoxilina, Benzilpenicilina Benzatina e outros)",
-      "prazo": "2026-12-21",
-      "url": "https://pncp.gov.br/app/editais/04461836000144/2026/63"
-    }
-  ],
+  "compras_abertas": [],
   "perguntas": [
     {
       "pergunta": "Como saber se um edital de medicamentos serve para a minha empresa?",
