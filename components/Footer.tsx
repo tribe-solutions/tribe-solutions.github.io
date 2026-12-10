@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
+import { organizationJsonLd as org } from "@/lib/structured-data";
 
 export function Footer() {
   const year = new Date().getFullYear();
   return (
-    <footer className="border-t border-line/60 bg-bg py-12">
+    <footer className="border-t border-line/60 bg-bg pt-12 pb-28 md:pb-12">
       <div className="container-tight flex flex-col gap-8 md:flex-row md:items-center md:justify-between">
         <div className="flex items-center">
           <Image
@@ -37,8 +38,10 @@ export function Footer() {
           </Link>
         </nav>
 
-        <p className="text-xs text-ink-faint">
-          © {year} Tribe Solutions · Manaus / AM ·{" "}
+        <p className="text-xs leading-relaxed text-ink-faint">
+          © {year} {org.legalName}
+          <br />
+          CNPJ {org.taxID} · Manaus / AM ·{" "}
           <Link href="/privacidade" className="underline-offset-2 transition-colors hover:text-ink hover:underline">
             Privacidade
           </Link>
