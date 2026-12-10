@@ -28,6 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${SITE}/tucano/` },
     { url: `${SITE}/cases/bora-licitar/` },
     { url: `${SITE}/cases/consultorio-digital/` },
+    { url: `${SITE}/cases/assinador/` },
     { url: `${SITE}/artigos/` },
     { url: `${SITE}/privacidade/` },
     ...artigos,
