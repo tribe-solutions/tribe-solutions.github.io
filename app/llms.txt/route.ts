@@ -43,6 +43,7 @@ Não confundir com outras empresas chamadas "Tribe" (Tribe Academy, Tribal, Trib
 ## Cases
 
 - [Bora Licitar](${SITE}/cases/bora-licitar/): plataforma com 11 agentes de IA que varrem, triam, orçam e assinam licitações públicas, com dois portões de decisão humana; três pessoas operam o volume.
+- [Assinador Tribe](${SITE}/cases/assinador/): plataforma própria de assinatura eletrônica. O contrato nasce assinado pela empresa com certificado ICP-Brasil, o cliente assina pelo link no celular, as testemunhas são avisadas por e-mail e a cobrança por PIX sai quando a última assina. Atende empresas e órgãos públicos.
 - [Consultório Digital](${SITE}/cases/consultorio-digital/): sistema de agenda, prontuário e faturamento para consultório de psicologia.
 - [Mundo Vivido](https://psimundovivido.com.br): site institucional de psicóloga clínica.
 - [Anmar](https://anmar.agr.br): site da marca de queijo coalho artesanal.

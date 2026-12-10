@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, ArrowRight } from "lucide-react";
 import { ConsultorioMiniatura } from "@/components/case/ConsultorioMockup";
+import { AssinadorMiniatura } from "@/components/case/AssinadorMockup";
 
 type CaseItem = {
   name: string;
@@ -11,7 +12,7 @@ type CaseItem = {
   tag: string;
   image?: string;
   imageAlt?: string;
-  mockup?: "boralicitar" | "consultorio";
+  mockup?: "boralicitar" | "consultorio" | "assinador";
   /** Rota interna: abre na mesma aba e não leva rel="noopener". */
   interno?: boolean;
 };
@@ -23,6 +24,14 @@ const cases: CaseItem[] = [
     domain: "476 triadas · 10 na mesa",
     tag: "SaaS · GovTech",
     mockup: "boralicitar",
+    interno: true,
+  },
+  {
+    name: "Assinador Tribe",
+    href: "/cases/assinador",
+    domain: "Assina, cobra e avisa sozinho",
+    tag: "Produto próprio · Assinatura",
+    mockup: "assinador",
     interno: true,
   },
   {
@@ -73,16 +82,15 @@ export function Cases() {
             </p>
             {/* Não é mais "No ar agora": o Consultório Digital entrou na grade e
                 é projeto entregue, não operação corrente. O título precisa valer
-                para os cinco. */}
+                para todos. */}
             <h2 className="mt-2 text-3xl tracking-tight text-ink md:text-4xl">
               O que já saiu daqui.
             </h2>
           </div>
         </div>
 
-        {/* Três colunas, não quatro: com cinco cases a grade de 4 deixa um órfão
-            na segunda linha, e os dois cards que são mockup de tela só ficam
-            legíveis com a largura maior. */}
+        {/* Três colunas, não quatro: com seis cases fecham duas linhas cheias, e
+            os cards que são mockup de tela só ficam legíveis com a largura maior. */}
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {cases.map((c, i) => {
             const Seta = c.interno ? ArrowRight : ArrowUpRight;
@@ -101,6 +109,8 @@ export function Cases() {
                     <BoraLicitarMockup />
                   ) : c.mockup === "consultorio" ? (
                     <ConsultorioMiniatura />
+                  ) : c.mockup === "assinador" ? (
+                    <AssinadorMiniatura />
                   ) : null}
                 </div>
 
