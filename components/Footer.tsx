@@ -2,6 +2,14 @@ import Image from "next/image";
 import Link from "next/link";
 import { organizationJsonLd as org } from "@/lib/structured-data";
 
+const UFS: [string, string][] = [
+  ["AC", "Acre"], ["AL", "Alagoas"], ["AM", "Amazonas"], ["AP", "Amapá"], ["BA", "Bahia"], ["CE", "Ceará"],
+  ["DF", "Distrito Federal"], ["ES", "Espírito Santo"], ["GO", "Goiás"], ["MA", "Maranhão"], ["MG", "Minas Gerais"],
+  ["MS", "Mato Grosso do Sul"], ["MT", "Mato Grosso"], ["PA", "Pará"], ["PB", "Paraíba"], ["PE", "Pernambuco"], ["PI", "Piauí"],
+  ["PR", "Paraná"], ["RJ", "Rio de Janeiro"], ["RN", "Rio Grande do Norte"], ["RO", "Rondônia"], ["RR", "Roraima"],
+  ["RS", "Rio Grande do Sul"], ["SC", "Santa Catarina"], ["SE", "Sergipe"], ["SP", "São Paulo"], ["TO", "Tocantins"],
+];
+
 export function Footer() {
   const year = new Date().getFullYear();
   return (
@@ -27,6 +35,9 @@ export function Footer() {
           <Link href="/#licitacoes" className="transition-colors hover:text-ink">
             Licitações
           </Link>
+          <a href="/editais/" className="transition-colors hover:text-ink">
+            Editais abertos
+          </a>
           <Link href="/artigos" className="transition-colors hover:text-ink">
             Artigos
           </Link>
@@ -47,6 +58,15 @@ export function Footer() {
           </Link>
         </p>
       </div>
+      {/* editais por estado em todo o site: os índices do Tucano (/editais/<uf>/) ganham link interno de cada página */}
+      <nav aria-label="Editais por estado" className="container-tight mt-8 flex flex-wrap gap-x-3 gap-y-1 text-xs text-ink-faint">
+        <span>Editais por estado:</span>
+        {UFS.map(([uf, nome]) => (
+          <a key={uf} href={`/editais/${uf.toLowerCase()}/`} title={`Editais abertos em ${nome}`} className="transition-colors hover:text-ink">
+            {uf}
+          </a>
+        ))}
+      </nav>
     </footer>
   );
 }

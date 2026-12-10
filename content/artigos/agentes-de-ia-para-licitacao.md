@@ -66,6 +66,8 @@ Triagem de currículo, análise de contrato, atendimento que precisa decidir pra
 
 Quando dizemos que a Tribe faz automação com IA, é disso que estamos falando — não de plugar um chatbot no site. É desenhar o pipeline, escolher onde o modelo decide e onde ele só sugere, e deixar o humano no ponto onde o julgamento dele vale alguma coisa.
 
+O resultado desse pipeline fica público: veja os [editais abertos de software e serviços de TI](/editais/software-e-servicos-de-ti/) ou [todos os editais abertos hoje](/editais/).
+
 ---
 
 *A Tribe roda esse pipeline no próprio dia a dia e disponibiliza o [Kanban de Licitações](https://kanban.boralicitar.com) pra terceiros. Se você tem um processo que parece com isso e quer conversar sobre automatizar, [chama a gente no WhatsApp](#whatsapp).*

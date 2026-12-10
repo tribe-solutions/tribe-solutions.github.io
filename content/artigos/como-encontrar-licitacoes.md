@@ -75,6 +75,8 @@ Buscar licitação não é um problema de acesso — tudo está público. É um 
 
 Sobre como isso funciona por dentro, escrevemos em [o que faz um agente de IA de licitação](/artigos/agentes-de-ia-para-licitacao/).
 
+Pra não começar do zero: a Tribe publica [todos os editais abertos do PNCP](/editais/), com filtro por estado e por categoria, e o resultado (vencedor e valor homologado) dos que já encerraram.
+
 ---
 
 *A Tribe construiu o [Kanban de Licitações](https://kanban.boralicitar.com) pra resolver exatamente isso no nosso próprio dia a dia — e hoje ele roda pra terceiros também. Se você quer conversar sobre automação, software sob medida ou sobre esse mercado, [chama a gente no WhatsApp](#whatsapp).*
