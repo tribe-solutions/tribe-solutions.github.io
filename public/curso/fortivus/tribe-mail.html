@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tribe Mail da Fortivus: como usar e configurar</title>
+<meta name="description" content="Como usar o e-mail @fortivusgroup.com.br: webmail, Outlook, Gmail, celular, Claude e como ficou a migração.">
+<link rel="icon" href="/logo-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F8F6F0; --paper2:#EFECE2; --line:#DDD8C9; --ink:#0F1B15; --ink2:#3C4A41; --ink3:#5F6B63;
+  --lime:#88DA2D; --green:#2E8A1B; --deep:#0C5E21; --night:#0F1B15; --mint:#E4F2D6;
+  --red:#B23A26; --redbg:#F7E1DB; --amber:#8A5A06; --amberbg:#F6EBD3;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:Figtree,system-ui,sans-serif; --mono:"JetBrains Mono",Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--paper);color:var(--ink);font:17px/1.6 var(--body)}
+a{color:var(--deep);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.wrap{max-width:920px;margin:0 auto;padding:0 24px}
+header.topo{position:sticky;top:0;z-index:5;background:rgba(248,246,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.topo .wrap{display:flex;align-items:center;gap:14px;height:60px}
+header.topo img{height:28px;width:auto}
+header.topo span{font:600 14px var(--body);color:var(--ink3)}
+header.topo nav{margin-left:auto;display:flex;gap:16px;font:600 14px var(--body);overflow-x:auto;white-space:nowrap}
+header.topo nav a{color:var(--ink2);text-decoration:none}
+header.topo nav a:hover{color:var(--green)}
+.hero{padding:64px 0 40px}
+.kicker{font:700 13px var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--green)}
+h1,h2,h3{font-family:var(--display);letter-spacing:-.02em;line-height:1.08}
+h1{font-weight:800;font-size:clamp(34px,6vw,56px);margin-top:10px}
+h1 em,h2 em{font-style:normal;color:var(--green)}
+h2{font-weight:800;font-size:clamp(26px,4vw,36px);margin-bottom:14px}
+h3{font-weight:700;font-size:20px;margin:28px 0 8px}
+.lead{font-size:19px;color:var(--ink2);max-width:700px;margin-top:16px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+p+p{margin-top:12px}
+p,li{color:var(--ink2)}
+b,strong{color:var(--ink)}
+ol,ul{padding-left:22px}
+li{margin:6px 0}
+code,.mono{font-family:var(--mono);font-size:.92em}
+code{background:var(--paper2);border:1px solid var(--line);border-radius:6px;padding:1px 6px;word-break:break-all}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.card .n{font:800 34px var(--display);color:var(--green);line-height:1}
+.card .t{font-weight:600;color:var(--ink);margin-top:6px}
+.card p{font-size:15px;margin-top:4px}
+.btn{display:inline-flex;align-items:center;gap:8px;margin-top:22px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px}
+.btn:hover{background:var(--deep)}
+table{width:100%;border-collapse:collapse;margin-top:16px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15.5px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--paper2);font-weight:700;color:var(--ink)}
+tr:last-child td{border-bottom:0}
+td .mono{color:var(--ink)}
+.tabela{overflow-x:auto}
+.aviso{border-radius:12px;padding:14px 18px;margin-top:18px;font-size:16px}
+.aviso.ok{background:var(--mint);border:1px solid #C3E2A8}
+.aviso.atencao{background:var(--amberbg);border:1px solid #E8D3A4}
+.aviso.nao{background:var(--redbg);border:1px solid #EBC3B8}
+.aviso b{display:block;margin-bottom:2px}
+.term{position:relative;background:var(--night);color:#D8E6DC;font:14.5px/1.65 var(--mono);border-radius:12px;padding:16px 18px;margin-top:12px;white-space:pre-wrap;word-break:break-all}
+.term .c{color:#8FA897}
+.copiar{position:absolute;top:8px;right:8px;background:#26392D;color:#D8E6DC;border:0;border-radius:8px;font:600 12.5px var(--body);padding:6px 10px;cursor:pointer}
+.copiar:hover{background:#355041}
+.passos{counter-reset:p;list-style:none;padding:0}
+.passos>li{counter-increment:p;position:relative;padding-left:40px;margin:12px 0}
+.passos>li::before{content:counter(p);position:absolute;left:0;top:1px;width:27px;height:27px;border-radius:50%;background:var(--ink);color:var(--paper);font:700 14px/27px var(--body);text-align:center}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:12px}
+summary{cursor:pointer;padding:14px 18px;font-weight:700;color:var(--ink);list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--green);font-size:20px;line-height:1}
+details[open] summary::after{content:"−"}
+details .det{padding:0 18px 16px}
+.fluxo{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}
+.fluxo .b{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:15px}
+.fluxo .b b{display:block;font-size:15.5px}
+.fluxo .seta{color:var(--green);font-weight:800}
+.pessoas{columns:2 240px;margin-top:14px;padding-left:20px}
+footer{padding:40px 0 60px;border-top:1px solid var(--line);color:var(--ink3);font-size:14.5px}
+@media (max-width:640px){header.topo span{display:none} .hero{padding-top:40px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topo">
+  <div class="wrap">
+    <a href="/curso/fortivus/" aria-label="Voltar para a página do curso"><img src="/logo.png" alt="Tech Tribe Solutions"></a>
+    <span>Imersão de IA · Fortivus</span>
+    <nav aria-label="Seções">
+      <a href="#migracao">Migração</a>
+      <a href="#webmail">Webmail</a>
+      <a href="#outlook">Outlook</a>
+      <a href="#gmail">Gmail e celular</a>
+      <a href="#claude">Claude</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="kicker">Tribe Mail · @fortivusgroup.com.br</p>
+    <h1>O e-mail da Fortivus <em>mudou de casa</em>. Veja como usar.</h1>
+    <p class="lead">Desde 11/12/2026 os e-mails da Fortivus chegam no Tribe Mail, e não mais na Hostinger. Cada pessoa tem o próprio e-mail, os endereços de setor viraram grupos e nada do que estava na Hostinger se perdeu.</p>
+    <a class="btn" href="https://mail.fortivusgroup.com.br" target="_blank" rel="noopener">Abrir o webmail: mail.fortivusgroup.com.br ↗</a>
+    <div class="cards">
+      <div class="card"><div class="n">14</div><div class="t">e-mails pessoais</div><p>nome.sobrenome@fortivusgroup.com.br, 50 GB cada</p></div>
+      <div class="card"><div class="n">7</div><div class="t">grupos de setor</div><p>fiscal@, contabil@, financeiro@... continuam recebendo</p></div>
+      <div class="card"><div class="n">6.028</div><div class="t">e-mails antigos trazidos</div><p>cerca de 2,5 GB com as pastas, sem nenhum erro</p></div>
+    </div>
+  </div>
+
+  <section id="migracao" aria-labelledby="h-migracao">
+    <h2 id="h-migracao">Como ficou a migração</h2>
+    <p>Antes, cada setor dividia uma caixa só (por exemplo, todo mundo do fiscal entrava no <code>fiscal@</code> com a mesma senha). Agora é assim:</p>
+    <div class="fluxo" aria-label="Caminho de um e-mail enviado para um endereço de setor">
+      <div class="b">Cliente escreve para<b>fiscal@fortivusgroup.com.br</b></div>
+      <span class="seta" aria-hidden="true">→</span>
+      <div class="b">O grupo entrega para<b>Anabe e Juliana</b></div>
+      <span class="seta" aria-hidden="true">+</span>
+      <div class="b">e guarda uma cópia em<b>arquivo-fiscal@</b></div>
+    </div>
+
+    <h3>1. Cada pessoa tem o seu e-mail</h3>
+    <p>Com senha própria, 50 GB, no formato <code>nome.sobrenome@fortivusgroup.com.br</code> (alguns só com o nome, como <code>luciana@</code>). É nele que você entra no webmail, no Outlook, no celular e no Claude.</p>
+
+    <h3>2. Os endereços antigos de setor viraram grupos</h3>
+    <p>O cliente continua escrevendo para o mesmo endereço de sempre. A mensagem chega na caixa de cada pessoa do grupo e uma cópia fica guardada no arquivo do setor.</p>
+    <div class="tabela">
+    <table>
+      <caption class="sr" style="text-align:left;padding:0 0 8px;font-weight:600;color:var(--ink3);caption-side:top">Grupos de e-mail da Fortivus em 11/12/2026</caption>
+      <thead><tr><th scope="col">Grupo (endereço antigo)</th><th scope="col">Quem recebe</th><th scope="col">Arquivo do setor</th><th scope="col">E-mails antigos</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">administrativo@</td><td>Angelinne, Luciana</td><td class="mono">arquivo-administrativo@</td><td>372</td></tr>
+        <tr><td class="mono">contabil@</td><td>Amauri, Caio</td><td class="mono">arquivo-contabil@</td><td>791</td></tr>
+        <tr><td class="mono">financeiro@</td><td>Bianca, Vitória</td><td class="mono">arquivo-financeiro@</td><td>3.286</td></tr>
+        <tr><td class="mono">fiscal@</td><td>Anabe, Juliana</td><td class="mono">arquivo-fiscal@</td><td>447</td></tr>
+        <tr><td class="mono">pessoal@</td><td>Cleide</td><td class="mono">arquivo-pessoal@</td><td>812</td></tr>
+        <tr><td class="mono">societario@</td><td>Andra, Tamiris</td><td class="mono">arquivo-societario@</td><td>311</td></tr>
+        <tr><td class="mono">fortivus@</td><td>Luciana, Eliel, Thiago, Marcus</td><td class="mono">arquivo-fortivus@</td><td>9</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="margin-top:10px;font-size:15px">Todos os endereços terminam em @fortivusgroup.com.br. Entrou alguém, saiu alguém ou mudou de setor: o administrador da Fortivus ajusta, ou chame a Tribe.</p>
+
+    <h3>3. Os e-mails antigos estão no arquivo do setor</h3>
+    <p>Tudo o que estava na Hostinger foi copiado, com as pastas, para a caixa <code>arquivo-&lt;setor&gt;</code>. Quem é do grupo consegue <b>ler</b> esse arquivo, mas não apagar: o histórico fica protegido.</p>
+    <div class="aviso atencao"><b>Onde ver os e-mails antigos</b>No Outlook do computador (e no Thunderbird) eles aparecem numa pasta chamada <b>Shared Folders</b> (pastas compartilhadas), logo abaixo da sua caixa. No webmail, por enquanto, aparece só a sua caixa pessoal.</div>
+
+    <h3>As pessoas com e-mail novo</h3>
+    <ul class="pessoas">
+      <li>Amauri Silva</li><li>Anabe Nunes</li><li>Andra Silva</li><li>Angelinne Filgueiras</li>
+      <li>Bianca Abrantes</li><li>Caio Brandão</li><li>Cleide Alves</li><li>Eliel</li>
+      <li>Juliana Maciel</li><li>Luciana</li><li>Marcus</li><li>Tamiris Vieira</li>
+      <li>Thiago</li><li>Vitória Santos</li><li>Administração (admin@, para criar caixa e trocar senha)</li>
+    </ul>
+  </section>
+
+  <section id="webmail" aria-labelledby="h-webmail">
+    <h2 id="h-webmail">Usar no navegador (webmail)</h2>
+    <ol class="passos">
+      <li>Abra <a href="https://mail.fortivusgroup.com.br" target="_blank" rel="noopener">mail.fortivusgroup.com.br</a> no Chrome ou no Edge.</li>
+      <li>Entre com o <b>e-mail completo</b> e a senha que a Tribe passou.</li>
+      <li>No primeiro acesso, troque a senha pelo menu da sua conta. Não anote a senha em papel nem mande por WhatsApp.</li>
+    </ol>
+    <h3>O que dá para fazer</h3>
+    <ul>
+      <li><b>Conversas:</b> as respostas ficam juntas, como no WhatsApp.</li>
+      <li><b>Escrever com formatação:</b> <code>*negrito*</code> e <code>_itálico_</code>, como no WhatsApp. Dá para colar print e arrastar anexo.</li>
+      <li><b>Pastas:</b> crie pastas por cliente e arraste os e-mails.</li>
+      <li><b>Contatos</b> e <b>assinatura</b> ficam no menu.</li>
+      <li><b>Claude e automações:</b> onde você cria a chave para ligar o e-mail no Claude (veja abaixo).</li>
+      <li><b>Administração</b> (só para o admin@): criar caixa, trocar senha de quem esqueceu.</li>
+    </ul>
+    <div class="aviso ok"><b>Segurança que vem junto</b>Antivírus e anti-spam em toda mensagem, SPF, DKIM e DMARC para não cair no spam do cliente, e backup diário no Brasil.</div>
+  </section>
+
+  <section id="outlook" aria-labelledby="h-outlook">
+    <h2 id="h-outlook">Configurar no Outlook</h2>
+    <p>Use sempre <b>IMAP</b>. Assim o e-mail fica no servidor e aparece igual no webmail, no Outlook, no celular e no backup.</p>
+    <div class="tabela">
+    <table>
+      <thead><tr><th scope="col"></th><th scope="col">Servidor</th><th scope="col">Porta</th><th scope="col">Segurança</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Entrada (IMAP)</th><td class="mono">mail.fortivusgroup.com.br</td><td class="mono">993</td><td>SSL/TLS</td></tr>
+        <tr><th scope="row">Saída (SMTP)</th><td class="mono">mail.fortivusgroup.com.br</td><td class="mono">465</td><td>SSL/TLS, com autenticação</td></tr>
+        <tr><th scope="row">Usuário</th><td colspan="3">o e-mail completo, ex.: <span class="mono">nome.sobrenome@fortivusgroup.com.br</span></td></tr>
+        <tr><th scope="row">Senha</th><td colspan="3">a mesma do webmail</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="margin-top:10px;font-size:15px">O programa não aceitou a porta 465? Use <b>587</b> com <b>STARTTLS</b>. O endereço <span class="mono">mail.tribesolutions.com.br</span> também funciona: é o mesmo servidor.</p>
+
+    <details open>
+      <summary>Outlook clássico (Windows, Office)</summary>
+      <div class="det">
+        <ol class="passos">
+          <li>Arquivo › <b>Adicionar conta</b>.</li>
+          <li>Digite o seu e-mail, clique em <b>Opções avançadas</b> e marque <b>Permitir que eu configure minha conta manualmente</b>. Conectar.</li>
+          <li>Escolha <b>IMAP</b>.</li>
+          <li>Preencha entrada e saída com os dados da tabela. Avançar, digite a senha, Conectar.</li>
+          <li>Os e-mails antigos do seu setor aparecem na pasta <b>Shared Folders</b>.</li>
+        </ol>
+      </div>
+    </details>
+    <details>
+      <summary>Novo Outlook (Windows 11)</summary>
+      <div class="det">
+        <ol class="passos">
+          <li>Configurações (engrenagem) › Contas › <b>Adicionar conta</b>.</li>
+          <li>Digite o seu e-mail. Se ele sugerir outro provedor, troque para <b>IMAP</b>.</li>
+          <li>Abra <b>Mostrar mais</b> / configurações avançadas e preencha os dados da tabela.</li>
+          <li>Continuar e digite a senha.</li>
+        </ol>
+      </div>
+    </details>
+    <div class="aviso nao"><b>POP3 não</b>O POP3 baixa o e-mail para um computador só e tira do servidor: ele some do webmail, do celular e do backup. Se o programa perguntar, escolha IMAP.</div>
+  </section>
+
+  <section id="gmail" aria-labelledby="h-gmail">
+    <h2 id="h-gmail">Gmail e celular</h2>
+    <details open>
+      <summary>App do Gmail no celular (Android ou iPhone)</summary>
+      <div class="det">
+        <ol class="passos">
+          <li>Toque na sua foto (canto de cima) › <b>Adicionar outra conta</b> › <b>Outro</b>.</li>
+          <li>Digite o e-mail e escolha <b>Pessoal (IMAP)</b>.</li>
+          <li>Digite a senha.</li>
+          <li>Servidor de entrada <span class="mono">mail.fortivusgroup.com.br</span>, porta 993, SSL/TLS. Servidor de saída igual, porta 465, SSL/TLS, com login.</li>
+        </ol>
+      </div>
+    </details>
+    <details>
+      <summary>Gmail no computador (gmail.com)</summary>
+      <div class="det">
+        <p><b>Não dá mais.</b> Em 2026 o Google desligou no Gmail do computador a opção “Verificar e-mails de outras contas” (POP) e o Gmailify. No computador, use o webmail ou o Outlook.</p>
+        <p>Também não recomendamos encaminhar tudo para um Gmail: cria uma cópia dos e-mails de cliente fora do backup da Fortivus (LGPD).</p>
+      </div>
+    </details>
+    <details>
+      <summary>iPhone (app Mail) e celulares Samsung</summary>
+      <div class="det">
+        <p><b>iPhone:</b> Ajustes › Apps › Mail › Contas de E-mail › Adicionar Conta › <b>Outra</b> › Adicionar Conta de E-mail › <b>IMAP</b>, e os dados da tabela.</p>
+        <p><b>Samsung Email:</b> Adicionar conta › Outros › digite o e-mail › <b>Config. manual</b> › <b>Conta IMAP</b>, e os dados da tabela.</p>
+      </div>
+    </details>
+  </section>
+
+  <section id="claude" aria-labelledby="h-claude">
+    <h2 id="h-claude">Ligar o e-mail no Claude</h2>
+    <p>Leva dois minutos e é uma vez por computador. A chave é sua e da sua caixa: o Claude enxerga só o seu e-mail pessoal.</p>
+    <ol class="passos">
+      <li>Abra <a href="https://mail.fortivusgroup.com.br/automacoes" target="_blank" rel="noopener">mail.fortivusgroup.com.br/automacoes</a> e clique em <b>Criar chave</b>. Dê o nome do computador (ex.: “notebook do fiscal”).</li>
+      <li>Copie o <b>Comando para o Claude Code</b> que aparece (a chave só aparece uma vez).</li>
+      <li>Cole no <b>PowerShell</b>, não no chat do Claude. O comando tem este formato:</li>
+    </ol>
+    <div class="term"><button class="copiar" type="button" data-copiar="claude mcp add --scope user --transport http tribe-mail https://mail.fortivusgroup.com.br/api/mcp --header &quot;Authorization: Bearer SUA_CHAVE&quot;">Copiar modelo</button>claude mcp add --scope user --transport http tribe-mail https://mail.fortivusgroup.com.br/api/mcp --header "Authorization: Bearer <span class="c">tmk_...</span>"</div>
+    <ol class="passos" start="4" style="counter-reset:p 3">
+      <li>Feche e abra o Claude Code e digite <code>/mcp</code>: aparece <b>tribe-mail</b> conectado, com 12 ferramentas.</li>
+    </ol>
+    <p>Com o plugin fortivus atualizado (0.5.0), é só digitar <code>/email-fortivus</code> que o Claude guia esses passos.</p>
+    <h3>O que pedir</h3>
+    <ul>
+      <li>“Ache os e-mails desta semana com XML de nota, baixe e salve na pasta de cada cliente.”</li>
+      <li>“Quem pediu segunda via de guia nos últimos 3 dias? Prepare um rascunho para cada um.”</li>
+      <li>“Separe o que veio da Receita, PGFN, SEFAZ e Prefeitura este mês e me diga o que tem prazo.”</li>
+      <li>“Mova para Clientes/X todo e-mail desse domínio que ficou na Entrada.”</li>
+    </ul>
+    <div class="aviso ok"><b>O Claude não apaga e não envia sozinho</b>Ele busca, lê, baixa anexo, cria rascunho, responde na conversa, move e cria pasta. Não existe ferramenta para apagar de vez. A regra do CLAUDE.md continua: o Claude prepara, a pessoa revisa e envia.</div>
+    <div class="aviso nao"><b>A chave foi parar no chat?</b>Apague a chave na tela Claude e automações e crie outra. Apagar a chave não troca a sua senha.</div>
+  </section>
+
+  <section aria-labelledby="h-problemas">
+    <h2 id="h-problemas">Deu problema?</h2>
+    <ul>
+      <li><b>Senha errada:</b> confira se digitou o e-mail completo. Esqueceu: peça ao admin da Fortivus para gerar outra.</li>
+      <li><b>Outlook não envia:</b> troque a saída para a porta 587 com STARTTLS e marque “meu servidor de saída requer autenticação”.</li>
+      <li><b>Não acho um e-mail antigo:</b> procure em Shared Folders › arquivo-&lt;seu setor&gt; no Outlook.</li>
+      <li><b>Cliente diz que o e-mail voltou:</b> mande print da mensagem de erro para a Tribe.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Tech Tribe Solutions · Imersão de IA Fortivus · Suporte pelo WhatsApp da Tribe · <a href="/curso/fortivus/">Voltar para a página do curso</a></div>
+</footer>
+<script>
+document.querySelectorAll('.copiar').forEach(function(b){
+  b.addEventListener('click',function(){
+    navigator.clipboard.writeText(b.dataset.copiar).then(function(){
+      var t=b.textContent; b.textContent='Copiado'; setTimeout(function(){b.textContent=t},1600);
+    });
+  });
+});
+</script>
+</body>
+</html>

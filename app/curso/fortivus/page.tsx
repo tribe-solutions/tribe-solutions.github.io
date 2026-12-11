@@ -64,6 +64,24 @@ Write-Host "Pronto: digite $nome para abrir o Claude"`;
 const ATUALIZAR =
   "Atualize o plugin fortivus: baixe https://tribesolutions.com.br/curso/fortivus/fortivus-claude.zip, extraia por cima da pasta fortivus-claude no meu usuário (no Windows: Expand-Archive -Force para $env:USERPROFILE) e rode claude plugin marketplace update fortivus. Me mostre a versão do plugin no final.";
 
+const MATERIAIS = [
+  {
+    href: "/curso/fortivus/tribe-mail.html",
+    titulo: "Tribe Mail: como usar e configurar",
+    texto: "Como ficou a migração (grupos de setor e e-mails antigos), webmail, Outlook, Gmail, celular e como ligar o e-mail no Claude.",
+  },
+  {
+    href: "/curso/fortivus/imersao-parte2.html",
+    titulo: "Parte 2: o escritório conectado ao Claude",
+    texto: "Certidões com /cnd, o e-mail da Fortivus dentro do Claude, banco e sistemas Windows.",
+  },
+  {
+    href: "/curso/fortivus/mcp-fortes.html",
+    titulo: "MCP do Fortes",
+    texto: "Os seis passos para o Claude consultar o Fortes AC, só leitura. No plugin: /mcp-fortes.",
+  },
+];
+
 const MEMORIA = [
   {
     arquivo: "CLAUDE.md",
@@ -106,7 +124,27 @@ export default function CursoFortivus() {
             Baixar o plugin (fortivus-claude.zip)
           </a>
 
-          <ol className="mt-14 space-y-10">
+          <section className="mt-14 max-w-2xl" aria-labelledby="materiais">
+            <h2 id="materiais" className="text-2xl tracking-tight text-ink md:text-3xl">
+              Materiais da imersão
+            </h2>
+            <ul className="mt-6 space-y-4">
+              {MATERIAIS.map((m) => (
+                <li key={m.href}>
+                  <a
+                    href={m.href}
+                    className="block rounded-xl border border-ink/10 px-5 py-4 transition-colors hover:border-forest-700"
+                  >
+                    <span className="text-lg tracking-tight text-ink">{m.titulo} →</span>
+                    <span className="mt-1 block text-base leading-relaxed text-ink-muted">{m.texto}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <h2 className="mt-20 text-2xl tracking-tight text-ink md:text-3xl">Instalação</h2>
+          <ol className="mt-8 space-y-10">
             {PASSOS.map((p, i) => (
               <li key={p.titulo} className="max-w-2xl">
                 <h2 className="text-xl tracking-tight text-ink">
