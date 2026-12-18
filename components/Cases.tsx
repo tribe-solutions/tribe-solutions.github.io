@@ -59,6 +59,14 @@ const cases: CaseItem[] = [
     imageAlt: "Site da Amazonia Med, distribuidora de medicamentos e produtos hospitalares em Manaus",
   },
   {
+    name: "Grupo São Bento",
+    href: "https://gsbam.com.br",
+    domain: "gsbam.com.br",
+    tag: "Site · Gastronomia",
+    image: "/cases/gsbam.webp",
+    imageAlt: "Site do Grupo São Bento, dono do Pesqueiro e da Eloin Pizza, restaurantes em Manaus",
+  },
+  {
     name: "Anmar",
     href: "https://anmar.agr.br",
     domain: "anmar.agr.br",
@@ -98,7 +106,7 @@ export function Cases() {
         </div>
 
         {/* Três colunas, não quatro: os cards que são mockup de tela só ficam
-            legíveis com a largura maior. Com sete cases a última linha fica com um. */}
+            legíveis com a largura maior. Com oito cases a última linha fica com dois. */}
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {cases.map((c, i) => {
             const Seta = c.interno ? ArrowRight : ArrowUpRight;
