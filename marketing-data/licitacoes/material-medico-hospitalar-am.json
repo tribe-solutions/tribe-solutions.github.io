@@ -5,7 +5,7 @@
   "uf_nome": "Amazonas",
   "descricao": "Veja como funcionam as licitações de material médico-hospitalar e odontológico no Amazonas e o que olhar antes de disputar.",
   "abertura": "Vender material médico-hospitalar e odontológico para o governo no Amazonas tem uma particularidade: o estado é enorme, o rio é a estrada e a entrega pesa na conta. Quem atende Manaus pensa em frete e prazo de um jeito. Quem atende o interior pensa de outro.\n\nEsta página reúne licitações do ramo no Amazonas, com dados do PNCP, o portal oficial de compras públicas. Luvas, seringas, gaze, itens de consultório e materiais de dentista aparecem em editais de hospitais, secretarias de saúde e prefeituras.\n\nAntes de entrar numa disputa, olhe três coisas: os documentos que o edital pede, o prazo de entrega no local e se o produto precisa de alguma certificação para ser aceito.\n\nVale olhar também compras de outros estados, desde que você consiga cumprir o que o edital pede.\n\nNão sabe por onde começar? A Tech Tribe faz um raio-x grátis da sua empresa e mostra quais compras combinam com o que você vende. É mensalidade pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-21",
   "periodo": {
     "inicio": "2026-01-02",
     "fim": "2026-10-31"
@@ -37,7 +37,38 @@
       "formato": "inteiro"
     }
   ],
-  "compras_abertas": [],
+  "compras_abertas": [
+    {
+      "orgao": "Manaus Secretaria Municipal de Saude",
+      "objeto": "RP - Aquisição de Material Químico-Cirúrgico (Cateter para Oxigênio tipo Sonda, Formol e Óculos de Proteção Individual e outros)",
+      "prazo": "2026-12-21",
+      "url": "https://pncp.gov.br/app/editais/04461836000144/2026/62"
+    },
+    {
+      "orgao": "Municipio de Sao Paulo de Olivenca",
+      "objeto": "REGISTRO DE PREÇOS PARA CONTRATAÇÃO DE PESSOA JURÍDICA PARA FUTUROS E EVENTUAIS FORNECIMENTOS DE EQUIPAMENTOS E MATERIAIS PERMANENTES: MOBILIÁRIO EM GERAL; EQUIPAMENTOS MÉDICO-HOSPITALARES...",
+      "prazo": "2026-12-21",
+      "url": "https://pncp.gov.br/app/editais/05829577000124/2026/44"
+    },
+    {
+      "orgao": "Municipio de Barreirinha",
+      "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA O FORNECIMENTO DE MATERIAIS ODONTOLÓGICOS, DESTINADOS AO ABASTECIMENTO DOS CONSULTÓRIOS ODONTOLÓGICOS DAS UNIDADES BÁSICAS DE...",
+      "prazo": "2026-12-22",
+      "url": "https://pncp.gov.br/app/editais/04283040000149/2026/61"
+    },
+    {
+      "orgao": "Ministerio da Saude",
+      "objeto": "Aquisição de Material Médico Hospitalar - MMH",
+      "prazo": "2026-12-22",
+      "url": "https://pncp.gov.br/app/editais/00394544000185/2026/2720"
+    },
+    {
+      "orgao": "Municipio de Presidente Figueiredo",
+      "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA EVENTUAL CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO MATERIAIS PERMANENTES E DE CONSUMO ODONTOLÓGICO DESTINADOS AO ATENDIMENTO DA REDE MUNICIPAL DE SAÚDE DE PRESIDENTE...",
+      "prazo": "2026-12-22",
+      "url": "https://pncp.gov.br/app/editais/04628681000198/2026/106"
+    }
+  ],
   "perguntas": [
     {
       "pergunta": "Onde vejo licitações de material médico-hospitalar no Amazonas?",
