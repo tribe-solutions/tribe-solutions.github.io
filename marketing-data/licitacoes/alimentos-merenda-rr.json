@@ -1,0 +1,70 @@
+{
+  "ramo": "alimentos-merenda",
+  "ramo_nome": "Gêneros alimentícios e merenda",
+  "uf": "rr",
+  "uf_nome": "Roraima",
+  "descricao": "Veja como encontrar licitações de alimentos e merenda em Roraima e o que olhar no edital antes de mandar proposta.",
+  "abertura": "Vender alimento para a merenda escolar em Roraima começa por saber onde estão os editais. Prefeituras e o governo do estado compram arroz, feijão, carne, frutas, verduras e produtos de padaria para escolas e outros órgãos. Quem fornece em Boa Vista ou nas cidades do interior costuma ser empresa pequena, com pouca gente e pouco tempo.\n\nO problema é que os avisos ficam espalhados. Quem procura edital no susto perde tempo e, às vezes, a chance de vender. Um pregão de merenda pode pedir entrega em escola distante, com prazo curto e documentos em dia.\n\nEm cada edital, vale olhar o que o órgão quer comprar, onde entregar e até quando dá para mandar a proposta. Se a entrega fica longe da sua base, o frete pesa no preço. Se o prazo é curto, separe a papelada antes.\n\nComece pelo que você já fornece e veja se o órgão compra de forma parecida.\n\nNão há garantia de ganhar. Licitação é disputa, e vence a proposta que atende o edital.\n\nA Tribe avisa no WhatsApp os editais do seu ramo e cuida da proposta para você, com mensalidade pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
+  "atualizado": "2026-12-23",
+  "periodo": {
+    "inicio": "2026-01-02",
+    "fim": "2026-10-31"
+  },
+  "fonte": {
+    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br"
+  },
+  "total_itens": 1716,
+  "numeros": [
+    {
+      "rotulo": "itens publicados por órgãos públicos",
+      "valor": 1716,
+      "formato": "inteiro"
+    },
+    {
+      "rotulo": "órgãos compradores diferentes",
+      "valor": 47,
+      "formato": "inteiro"
+    },
+    {
+      "rotulo": "valor estimado dos 1104 itens homologados",
+      "valor": 121512852,
+      "formato": "reais"
+    },
+    {
+      "rotulo": "itens que terminaram sem vencedor (desertos ou fracassados)",
+      "valor": 69,
+      "formato": "inteiro"
+    }
+  ],
+  "compras_abertas": [
+    {
+      "orgao": "Comando do Exercito",
+      "objeto": "Aquisição de gêneros alimentícios do Quantitativo de Rancho (QR).",
+      "prazo": "2026-12-31",
+      "url": "https://pncp.gov.br/app/editais/00394452000103/2026/26331"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Preciso entender de licitação para começar?",
+      "resposta": "Não. A Tribe avisa no WhatsApp os editais do seu ramo e cuida da proposta para você."
+    },
+    {
+      "pergunta": "Quem compra alimentos e merenda em Roraima?",
+      "resposta": "Prefeituras, o governo do estado e outros órgãos públicos que mantêm escolas e serviços. Cada edital diz quem é o órgão e onde a entrega deve ser feita."
+    },
+    {
+      "pergunta": "Empresa pequena pode vender para a merenda?",
+      "resposta": "Pode participar de licitação, desde que atenda o que o edital pede e esteja com os documentos em dia. Não há garantia de ganhar."
+    },
+    {
+      "pergunta": "O que conferir antes de mandar a proposta?",
+      "resposta": "O item pedido, o local e o prazo de entrega, a data limite da proposta e os documentos exigidos. Se algo não fecha, é melhor deixar passar esse edital."
+    },
+    {
+      "pergunta": "Como faço para receber os editais do meu ramo?",
+      "resposta": "Peça o raio-x grátis pelo WhatsApp. A Tribe cobra mensalidade pequena e o resto só quando você ganha."
+    }
+  ]
+}
