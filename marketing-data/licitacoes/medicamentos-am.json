@@ -5,7 +5,7 @@
   "uf_nome": "Amazonas",
   "descricao": "Como acompanhar licitações de medicamentos no Amazonas e o que conferir no edital antes de decidir se vale participar.",
   "abertura": "Vender medicamento para o governo no Amazonas pede atenção a detalhes que não aparecem no título do edital. Distância, logística e prazo de entrega pesam muito, principalmente fora de Manaus.\n\nAntes de gastar tempo com uma proposta, vale conferir quatro coisas:\n\nO objeto e os itens. O nome do medicamento, a concentração e a forma de apresentação precisam bater com o que você consegue fornecer. O prazo de entrega. Entregar em Manaus é uma conta. Entregar no interior é outra. Os documentos exigidos. Cada edital lista o que o licitante precisa apresentar. Leia essa parte primeiro. O histórico do órgão. Vale ver se o comprador já comprou o mesmo item antes.\n\nO mesmo raciocínio serve para quem está em Roraima e olha editais do Amazonas, ou para uma empresa de Boa Vista que quer entender como esse mercado funciona.\n\nO raio-x grátis olha o seu ramo e mostra onde existe oportunidade para você. Depois, a mensalidade é pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
-  "atualizado": "2026-12-24",
+  "atualizado": "2026-12-25",
   "periodo": {
     "inicio": "2026-01-02",
     "fim": "2026-10-31"
@@ -39,18 +39,6 @@
   ],
   "compras_abertas": [
     {
-      "orgao": "Fundacao Hospital Adriano Jorge",
-      "objeto": "AQUISIÇÃO DE MAT. FARMACOLÓGICO - FHAJ",
-      "prazo": "2026-12-25",
-      "url": "https://pncp.gov.br/app/editais/06168092000108/2026/188"
-    },
-    {
-      "orgao": "Fundacao Hospital Adriano Jorge",
-      "objeto": "MATERIAL FARMACOLÓGICO - FHAJ",
-      "prazo": "2026-12-25",
-      "url": "https://pncp.gov.br/app/editais/06168092000108/2026/191"
-    },
-    {
       "orgao": "Empresa Brasileira de Servicos Hospitalares - Ebserh",
       "objeto": "O objeto da presente contratação é a seleção da proposta mais vantajosa para a contratação de empresa especializada na prestação de serviços gráficos destinados à confecção e ao fornecimento de...",
       "prazo": "2026-12-28",
@@ -67,6 +55,18 @@
       "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA EVENTUAL CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE MEDICAMENTOS DE USO HUMANO, DESTINADOS AO ATENDIMENTO DA REDE MUNICIPAL DE SAÚDE DE PRESIDENTE FIGUEIREDO/AM...",
       "prazo": "2026-12-30",
       "url": "https://pncp.gov.br/app/editais/04628681000198/2026/107"
+    },
+    {
+      "orgao": "Fundacao Hospital Adriano Jorge",
+      "objeto": "AQUISIÇÃO DE MATERIAL FARMACOLÓGICO",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/06168092000108/2026/198"
+    },
+    {
+      "orgao": "Fundacao Hospital Adriano Jorge",
+      "objeto": "AQUISIÇÃO DE MAT. FARMACOLÓGICO - FHAJ",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/06168092000108/2026/204"
     }
   ],
   "perguntas": [
