@@ -1,0 +1,94 @@
+{
+  "ramo": "obras-engenharia",
+  "ramo_nome": "Obras e engenharia",
+  "uf": "am",
+  "uf_nome": "Amazonas",
+  "descricao": "Licitações abertas de obras e engenharia no Amazonas, com órgão, objeto, modalidade e prazo. Veja como ler cada edital.",
+  "abertura": "Se a sua empresa faz obra ou serviço de engenharia no Amazonas, esta página reúne as licitações abertas do ramo no estado, com órgão, objeto, modalidade e prazo de cada uma.\n\nObra em Manaus tem um ritmo. Obra no interior tem outro. Reforma de escola em Parintins, ponte em Tefé, pavimentação em Itacoatiara: o edital muda conforme o município, e o transporte de material por barco ou balsa pesa na conta. Por isso vale olhar o local antes de olhar o valor.\n\nComo ler a lista\n\nVeja primeiro o prazo para enviar proposta. Confira o objeto e o que o edital pede de atestado técnico e de registro no conselho de engenharia. Só então leia o resto dos documentos exigidos.\n\nMuita empresa pequena perde licitação por detalhe de papel, não por preço. O raio-x grátis olha o seu CNPJ e mostra quais editais abertos combinam com você. Para quem seguir em frente: mensalidade pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
+  "atualizado": "2026-12-26",
+  "periodo": {
+    "inicio": "2026-01-02",
+    "fim": "2026-10-31"
+  },
+  "fonte": {
+    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br"
+  },
+  "total_itens": 2963,
+  "numeros": [
+    {
+      "rotulo": "itens publicados por órgãos públicos",
+      "valor": 2963,
+      "formato": "inteiro"
+    },
+    {
+      "rotulo": "órgãos compradores diferentes",
+      "valor": 127,
+      "formato": "inteiro"
+    },
+    {
+      "rotulo": "valor estimado dos 2451 itens homologados",
+      "valor": 919873022,
+      "formato": "reais"
+    },
+    {
+      "rotulo": "itens que terminaram sem vencedor (desertos ou fracassados)",
+      "valor": 75,
+      "formato": "inteiro"
+    }
+  ],
+  "compras_abertas": [
+    {
+      "orgao": "Municipio de Coari",
+      "objeto": "Registro de Preço para eventual aquisição de agregados para pavimentações e construções civis, visando atender as necessidades da Secretaria Municipal de Obras",
+      "prazo": "2026-12-28",
+      "url": "https://pncp.gov.br/app/editais/04262432000121/2026/201"
+    },
+    {
+      "orgao": "Comando do Exercito",
+      "objeto": "De acordo com o DIEx nº 9959-SALC/Div Adm Cmdo 12ª RM/Cmdo 12ª RM, de 26 de agosto de 2026, o Pregão Eletrônico nº 18/2026, destinado ao Quantitativo de Rancho (QR), encontra-se em fase de saneamento...",
+      "prazo": "2026-12-28",
+      "url": "https://pncp.gov.br/app/editais/00394452000103/2026/26496"
+    },
+    {
+      "orgao": "Municipio de Barreirinha",
+      "objeto": "CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA A PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA (ATEC) E TRABALHO SOCIAL (TS), NO ÂMBITO DO PROGRAMA NACIONAL DE HABITAÇÃO RURAL – PNHR, COMPREENDENDO O...",
+      "prazo": "2026-12-29",
+      "url": "https://pncp.gov.br/app/editais/04283040000149/2026/58"
+    },
+    {
+      "orgao": "Municipio de Silves",
+      "objeto": "[LICITANET] - CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA EM ENGENHARIA ELÉTRICA, DEVIDAMENTE REGISTRADA NO CREA, PARA A EXECUÇÃO DE OBRAS CIVIS, FORNECIMENTO DE MATERIAIS, EQUIPAMENTOS E MÃO DE...",
+      "prazo": "2026-12-29",
+      "url": "https://pncp.gov.br/app/editais/04477634000190/2026/80"
+    },
+    {
+      "orgao": "Comando do Exercito",
+      "objeto": "Contratação de empresa especializada para prestação de serviços continuados sob demanda de fretamento de aeronaves, sob demanda, para apoio logístico às atividades do Comando do 2º Grupamento de...",
+      "prazo": "2026-12-29",
+      "url": "https://pncp.gov.br/app/editais/00394452000103/2026/26177"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Preciso ter sede em Manaus para disputar obra no Amazonas?",
+      "resposta": "Em geral não. O edital diz o que exige de localização e de equipe. Leia a parte de habilitação técnica antes de decidir."
+    },
+    {
+      "pergunta": "O que é atestado de capacidade técnica?",
+      "resposta": "É um documento que comprova que a empresa já executou obra ou serviço parecido com o do edital. Cada edital define o que aceita."
+    },
+    {
+      "pergunta": "Empresa pequena consegue ganhar licitação de obra?",
+      "resposta": "Consegue disputar, e há editais de porte menor, como reformas e manutenção. Não dá para prometer resultado, mas dá para escolher os editais certos."
+    },
+    {
+      "pergunta": "Como sei qual edital combina com a minha empresa?",
+      "resposta": "O raio-x grátis no WhatsApp cruza o seu CNPJ com as licitações abertas e indica as mais próximas do que você faz."
+    },
+    {
+      "pergunta": "Esta lista cobre obras de outros estados?",
+      "resposta": "Não. Esta página lista só licitações abertas do Amazonas."
+    }
+  ]
+}
