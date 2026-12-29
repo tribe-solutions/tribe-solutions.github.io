@@ -5,7 +5,7 @@
   "uf_nome": "Amazonas",
   "descricao": "Licitações abertas de obras e engenharia no Amazonas, com órgão, objeto, modalidade e prazo. Veja como ler cada edital.",
   "abertura": "Se a sua empresa faz obra ou serviço de engenharia no Amazonas, esta página reúne as licitações abertas do ramo no estado, com órgão, objeto, modalidade e prazo de cada uma.\n\nObra em Manaus tem um ritmo. Obra no interior tem outro. Reforma de escola em Parintins, ponte em Tefé, pavimentação em Itacoatiara: o edital muda conforme o município, e o transporte de material por barco ou balsa pesa na conta. Por isso vale olhar o local antes de olhar o valor.\n\nComo ler a lista\n\nVeja primeiro o prazo para enviar proposta. Confira o objeto e o que o edital pede de atestado técnico e de registro no conselho de engenharia. Só então leia o resto dos documentos exigidos.\n\nMuita empresa pequena perde licitação por detalhe de papel, não por preço. O raio-x grátis olha o seu CNPJ e mostra quais editais abertos combinam com você. Para quem seguir em frente: mensalidade pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "periodo": {
     "inicio": "2026-01-02",
     "fim": "2026-10-31"
@@ -37,7 +37,38 @@
       "formato": "inteiro"
     }
   ],
-  "compras_abertas": [],
+  "compras_abertas": [
+    {
+      "orgao": "Municipio de Barreirinha",
+      "objeto": "CONTRATAÇÃO DE EMPRESA(S) ESPECIALIZADA(S) PARA A PRESTAÇÃO DE SERVIÇOS DE ASSISTÊNCIA TÉCNICA (ATEC) E TRABALHO SOCIAL (TS), NO ÂMBITO DO PROGRAMA NACIONAL DE HABITAÇÃO RURAL – PNHR, COMPREENDENDO O...",
+      "prazo": "2026-12-29",
+      "url": "https://pncp.gov.br/app/editais/04283040000149/2026/58"
+    },
+    {
+      "orgao": "Municipio de Silves",
+      "objeto": "[LICITANET] - CONTRATAÇÃO DE PESSOA JURÍDICA ESPECIALIZADA EM ENGENHARIA ELÉTRICA, DEVIDAMENTE REGISTRADA NO CREA, PARA A EXECUÇÃO DE OBRAS CIVIS, FORNECIMENTO DE MATERIAIS, EQUIPAMENTOS E MÃO DE...",
+      "prazo": "2026-12-29",
+      "url": "https://pncp.gov.br/app/editais/04477634000190/2026/80"
+    },
+    {
+      "orgao": "Comando do Exercito",
+      "objeto": "Contratação de empresa especializada para prestação de serviços continuados sob demanda de fretamento de aeronaves, sob demanda, para apoio logístico às atividades do Comando do 2º Grupamento de...",
+      "prazo": "2026-12-29",
+      "url": "https://pncp.gov.br/app/editais/00394452000103/2026/26177"
+    },
+    {
+      "orgao": "Superintendencia da Zona Franca de Manaus",
+      "objeto": "Contratação de serviços de engenharia contínuos para prestação de serviços de manutenção predial, preventiva e corretiva, continuados com dedicação exclusiva de mão de obra, bem como horas extras...",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/04407029000143/2026/59"
+    },
+    {
+      "orgao": "Secretaria Municipal de Limpeza Urbana - Semulsp",
+      "objeto": "Contratação de empresa especializada na construção de cemitério vertical",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/07763922000108/2026/15"
+    }
+  ],
   "perguntas": [
     {
       "pergunta": "Preciso ter sede em Manaus para disputar obra no Amazonas?",

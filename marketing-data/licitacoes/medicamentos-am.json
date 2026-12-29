@@ -5,7 +5,7 @@
   "uf_nome": "Amazonas",
   "descricao": "Como acompanhar licitações de medicamentos no Amazonas e o que conferir no edital antes de decidir se vale participar.",
   "abertura": "Vender medicamento para o governo no Amazonas pede atenção a detalhes que não aparecem no título do edital. Distância, logística e prazo de entrega pesam muito, principalmente fora de Manaus.\n\nAntes de gastar tempo com uma proposta, vale conferir quatro coisas:\n\nO objeto e os itens. O nome do medicamento, a concentração e a forma de apresentação precisam bater com o que você consegue fornecer. O prazo de entrega. Entregar em Manaus é uma conta. Entregar no interior é outra. Os documentos exigidos. Cada edital lista o que o licitante precisa apresentar. Leia essa parte primeiro. O histórico do órgão. Vale ver se o comprador já comprou o mesmo item antes.\n\nO mesmo raciocínio serve para quem está em Roraima e olha editais do Amazonas, ou para uma empresa de Boa Vista que quer entender como esse mercado funciona.\n\nO raio-x grátis olha o seu ramo e mostra onde existe oportunidade para você. Depois, a mensalidade é pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "periodo": {
     "inicio": "2026-01-02",
     "fim": "2026-10-31"
@@ -37,7 +37,38 @@
       "formato": "inteiro"
     }
   ],
-  "compras_abertas": [],
+  "compras_abertas": [
+    {
+      "orgao": "Manaus Secretaria Municipal de Saude",
+      "objeto": "RP - Aquisição de Material Farmacológico (Dexametasona, Amoxilina, Benzilpenicilina Benzatina e outros)",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/04461836000144/2026/63"
+    },
+    {
+      "orgao": "Municipio de Presidente Figueiredo",
+      "objeto": "[LICITANET] - REGISTRO DE PREÇO PARA EVENTUAL CONTRATAÇÃO DE EMPRESA PARA AQUISIÇÃO DE MEDICAMENTOS DE USO HUMANO, DESTINADOS AO ATENDIMENTO DA REDE MUNICIPAL DE SAÚDE DE PRESIDENTE FIGUEIREDO/AM...",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/04628681000198/2026/107"
+    },
+    {
+      "orgao": "Fundacao Hospital Adriano Jorge",
+      "objeto": "AQUISIÇÃO DE MATERIAL FARMACOLÓGICO",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/06168092000108/2026/198"
+    },
+    {
+      "orgao": "Fundacao Hospital Adriano Jorge",
+      "objeto": "AQUISIÇÃO DE MAT. FARMACOLÓGICO - FHAJ",
+      "prazo": "2026-12-30",
+      "url": "https://pncp.gov.br/app/editais/06168092000108/2026/204"
+    },
+    {
+      "orgao": "Comando da Marinha",
+      "objeto": "Aquisição de Equipamentos de Saúde, abrangendo as áreas de Medicina, Enfermagem, Odontologia, Farmácia, Fisioterapia e Fonoaudiologia",
+      "prazo": "2027-01-04",
+      "url": "https://pncp.gov.br/app/editais/00394502000144/2026/18498"
+    }
+  ],
   "perguntas": [
     {
       "pergunta": "Como saber se um edital de medicamentos serve para a minha empresa?",

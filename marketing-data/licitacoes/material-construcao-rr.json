@@ -1,0 +1,63 @@
+{
+  "ramo": "material-construcao",
+  "ramo_nome": "Material de construção, elétrico e hidráulico",
+  "uf": "rr",
+  "uf_nome": "Roraima",
+  "descricao": "Avisos de licitação de material de construção, elétrico e hidráulico em Roraima, publicados no PNCP, e como saber quais combinam com a sua empresa.",
+  "abertura": "Quem vende cimento, fio, cano, tinta ou ferramenta em Roraima tem um cliente que compra o ano inteiro: o poder público. Prefeituras, governo do estado e órgãos federais abrem licitação para reformar escola, consertar posto de saúde e manter prédio público.\n\nEsta página mostra os avisos de material de construção, elétrico e hidráulico publicados no PNCP, o portal oficial de compras públicas, por órgãos de Roraima. Não são todas as licitações do estado: alguns órgãos divulgam também em sites próprios.\n\nCada aviso traz o órgão, o objeto da compra e o link para o edital. Comece pelo que você já vende e pelo que fica perto de Boa Vista ou do seu município. Em material pesado, o frete pesa na conta.\n\nFazemos um raio-x grátis pelo WhatsApp: olhamos o que a sua empresa vende e apontamos quais avisos combinam com ela.\n\nQuero meu raio-x\n\nMensalidade pequena e o resto só quando você ganha.",
+  "atualizado": "2026-12-29",
+  "periodo": {
+    "inicio": "2026-01-02",
+    "fim": "2026-10-31"
+  },
+  "fonte": {
+    "nome": "PNCP (Portal Nacional de Contratações Públicas)",
+    "url": "https://pncp.gov.br"
+  },
+  "total_itens": 1261,
+  "numeros": [
+    {
+      "rotulo": "itens publicados por órgãos públicos",
+      "valor": 1261,
+      "formato": "inteiro"
+    },
+    {
+      "rotulo": "órgãos compradores diferentes",
+      "valor": 41,
+      "formato": "inteiro"
+    },
+    {
+      "rotulo": "valor estimado dos 923 itens homologados",
+      "valor": 68112390,
+      "formato": "reais"
+    },
+    {
+      "rotulo": "itens que terminaram sem vencedor (desertos ou fracassados)",
+      "valor": 145,
+      "formato": "inteiro"
+    }
+  ],
+  "compras_abertas": [],
+  "perguntas": [
+    {
+      "pergunta": "Onde encontro licitação de material de construção em Roraima?",
+      "resposta": "No PNCP, o Portal Nacional de Contratações Públicas, onde os órgãos publicam seus avisos. Alguns órgãos também divulgam em sites próprios, então vale conferir o site da prefeitura ou do órgão que te interessa."
+    },
+    {
+      "pergunta": "O que é o raio-x grátis?",
+      "resposta": "É uma conversa pelo WhatsApp em que olhamos o que a sua empresa vende e mostramos quais avisos abertos combinam com ela. O raio-x é grátis."
+    },
+    {
+      "pergunta": "Qual é a condição de preço?",
+      "resposta": "Mensalidade pequena e o resto só quando você ganha."
+    },
+    {
+      "pergunta": "Os avisos desta página estão atualizados?",
+      "resposta": "Eles vêm do PNCP e podem mudar depois de publicados. Antes de qualquer decisão, abra o edital e confira prazo e exigências."
+    },
+    {
+      "pergunta": "Preciso entender de TI para participar?",
+      "resposta": "Não. O que importa é ler o edital com calma e separar os documentos que ele pede. No raio-x, a gente te ajuda a ver por onde começar."
+    }
+  ]
+}
