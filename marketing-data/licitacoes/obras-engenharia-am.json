@@ -5,7 +5,7 @@
   "uf_nome": "Amazonas",
   "descricao": "Licitações abertas de obras e engenharia no Amazonas, com órgão, objeto, modalidade e prazo. Veja como ler cada edital.",
   "abertura": "Se a sua empresa faz obra ou serviço de engenharia no Amazonas, esta página reúne as licitações abertas do ramo no estado, com órgão, objeto, modalidade e prazo de cada uma.\n\nObra em Manaus tem um ritmo. Obra no interior tem outro. Reforma de escola em Parintins, ponte em Tefé, pavimentação em Itacoatiara: o edital muda conforme o município, e o transporte de material por barco ou balsa pesa na conta. Por isso vale olhar o local antes de olhar o valor.\n\nComo ler a lista\n\nVeja primeiro o prazo para enviar proposta. Confira o objeto e o que o edital pede de atestado técnico e de registro no conselho de engenharia. Só então leia o resto dos documentos exigidos.\n\nMuita empresa pequena perde licitação por detalhe de papel, não por preço. O raio-x grátis olha o seu CNPJ e mostra quais editais abertos combinam com você. Para quem seguir em frente: mensalidade pequena e o resto só quando você ganha.\n\nQuero meu raio-x",
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "periodo": {
     "inicio": "2026-01-02",
     "fim": "2026-10-31"
@@ -39,18 +39,6 @@
   ],
   "compras_abertas": [
     {
-      "orgao": "Superintendencia da Zona Franca de Manaus",
-      "objeto": "Contratação de serviços de engenharia contínuos para prestação de serviços de manutenção predial, preventiva e corretiva, continuados com dedicação exclusiva de mão de obra, bem como horas extras...",
-      "prazo": "2026-12-30",
-      "url": "https://pncp.gov.br/app/editais/04407029000143/2026/59"
-    },
-    {
-      "orgao": "Secretaria Municipal de Limpeza Urbana - Semulsp",
-      "objeto": "Contratação de empresa especializada na construção de cemitério vertical",
-      "prazo": "2026-12-30",
-      "url": "https://pncp.gov.br/app/editais/07763922000108/2026/15"
-    },
-    {
       "orgao": "Municipio de Autazes",
       "objeto": "[LICITANET] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA DE MANUTENÇÃO DO SISTEMA DE ILUMINAÇÃO PÚBLICA DO...",
       "prazo": "2027-01-04",
@@ -67,6 +55,18 @@
       "objeto": "Registro de Preços para eventual Aquisição de materiais elétricos e lâmpadas destinados a execução de serviços de manutenção, ampliação, reparos e instalações de redes de energia elétrica e sistema...",
       "prazo": "2027-01-11",
       "url": "https://pncp.gov.br/app/editais/04262432000121/2026/217"
+    },
+    {
+      "orgao": "Assembleia Legislativa do Estado do Amazonas",
+      "objeto": "Contratação de empresa de engenharia e/ou arquitetura para execução, sob demanda, de serviços de manutenção, conservação, reforma, adequação, modernização e intervenções corretivas em edificações...",
+      "prazo": "2027-01-13",
+      "url": "https://pncp.gov.br/app/editais/04530820000146/2026/42"
+    },
+    {
+      "orgao": "Prodam Processamento de Dados Amazonas S A",
+      "objeto": "Contratação de empresa especializada para prestação de Serviços Especializados em Engenharia de Segurança e em Medicina do Trabalho (regulamentados pela NR-4), com o objetivo de executar, de forma...",
+      "prazo": "2027-01-21",
+      "url": "https://pncp.gov.br/app/editais/04407920000180/2027/3"
     }
   ],
   "perguntas": [
